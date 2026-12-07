@@ -14,11 +14,11 @@ for m in tf:
     stats['pages_seen']+=1
     parts=m.name.split('/')
     if len(stats.setdefault('sample_names',[]))<5: stats['sample_names'].append(m.name)
-    lccn=next((p for p in parts if re.fullmatch(r'sn\d+',p)),None)
-    issue=next((p for p in parts if re.fullmatch(r'\d{10}',p)),None)
-    try: seq=int(re.sub(r'\D','',parts[-2]) or -1)
-    except Exception: seq=-1
-    if not lccn or not issue: continue
+    # layout: <lccn>/<YYYY>/<MM>/<DD>/ed-<e>/seq-<n>/ocr.txt
+    try:
+        k=next(i for i,p in enumerate(parts) if re.fullmatch(r'sn\d+',p))
+        lccn=parts[k]; issue=f"{parts[k+1]}-{parts[k+2]}-{parts[k+3]}"; seq=int(parts[k+5].split('-')[1])
+    except Exception: continue
     if LCCN!='any' and lccn!=LCCN: continue
     if seqs and seq not in seqs: continue
     if time.time()-T0>BUDGET: break
