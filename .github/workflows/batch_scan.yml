@@ -5,6 +5,12 @@ on:
       batches:
         description: 'JSON list of bulk-OCR batch names'
         required: true
+      lccn:
+        description: 'LCCN filter or any'
+        default: 'sn83030313'
+      seqs:
+        description: 'page sequence filter, e.g. 1 or 1,2 or any'
+        default: '1'
 jobs:
   scan:
     runs-on: ubuntu-latest
@@ -24,10 +30,10 @@ jobs:
           echo "HTTP $code"; if [ "$code" != "200" ]; then echo "not 200 - stopping (respecting access controls)"; exit 1; fi
       - name: stream and detect
         run: |
-          set -o pipefail
-          timeout 1500 bash -c "curl -sfL -A 'agony-cipher-research/0.1 (academic research; bulk data)' https://chroniclingamerica.loc.gov/data/ocr/${{ matrix.batch }}.tar.bz2 | python3 src/batch_process.py ${{ matrix.batch }} out" || echo "partial (timeout)"
+          curl -sfL -A 'agony-cipher-research/0.1 (academic research; bulk data)' https://chroniclingamerica.loc.gov/data/ocr/${{ matrix.batch }}.tar.bz2 | python3 src/batch_process.py ${{ matrix.batch }} out 1320 ${{ inputs.lccn }} ${{ inputs.seqs }} || true
           python3 src/batch_confirm.py out || true
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: scan-${{ matrix.batch }}
           path: out/

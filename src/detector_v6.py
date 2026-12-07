@@ -9,6 +9,8 @@ Pipeline per page:
 import re,json,math,collections
 PREREG=dict(Q_MIN=0.0,W=6,MAX_DICT=1,MIN_LETTERS=40,IC_MIN=0.050,LANG_MAX=-7.7319)   # LANG_MAX set by calibration
 LM=json.load(open('data/langmodels.json')); PEN=json.load(open('data/english_letter_freq.json')); TRI=LM['trigram']; EN=set(LM['english_words'])
+def profile_dist(words):
+    s=''.join(words); c=collections.Counter(s); n=len(s); return sum(abs(c[k]/n-PEN[k]) for k in PEN)
 def tri_score(words,lang):
     m=TRI[lang]; fl=m['__floor__']; s=0; n=0
     for w in words:
@@ -51,7 +53,5 @@ def segments(text,P=PREREG):
                mean_len=sum(map(len,words))/len(words),lang=best_lang(words),page_q=q,local_q=lq)
         out.append(f)
     return q,out
-def profile_dist(words):
-    s=''.join(words); c=collections.Counter(s); n=len(s); return sum(abs(c[k]/n-PEN[k]) for k in PEN)
 def accept(f,P=PREREG):
     return (profile_dist(f['words'])>0.7821 and f['ic']>=P['IC_MIN'] and f['lang'][0]<=P['LANG_MAX'] and 2.5<=f['mean_len']<=9)

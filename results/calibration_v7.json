@@ -1,0 +1,11 @@
+{
+ "params": {
+  "WIN": 8,
+  "R_MIN": 0.5,
+  "R0_MAX": 0.25
+ },
+ "pages": 24,
+ "fp_per_shuffled_page": 6.111111111111111,
+ "hits_per_real_page_mean": 1.5416666666666667,
+ "recall_synthetic": 1.0
+}

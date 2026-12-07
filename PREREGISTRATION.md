@@ -72,3 +72,23 @@ Fuzzy matching inflates shuffled controls as well: 20 controls of the first posi
 - the real rate exceeding the maximum of the 20 shuffled-control rates (same 54 keys) by at least 0.20.
 
 No further changes will be made before the production scan. Any later change will be reported together with its effect on the results.
+
+## Version 7: shift-scan detector (2026-12-07; frozen before any bulk-batch scan)
+
+**Why a new version.** Detectors v5.1 and v6 failed on real 1860s Herald OCR. v5.1 produced about 0.5 OCR-garbage hits per page. v6, which drops the OCR gates, produced about 21 hits per page. Both are unusable at scale. Clean text such as Clay's book had hidden this.
+
+**Detector v7** (`src/shiftscan.py`) targets the dominant historical class, simple keys: Caesar 1–25 and Atbash, each forward and reversed.
+- Windows of WIN = 10 alphabetic tokens.
+- Only tokens of 4 or more letters count toward the English-word rate.
+- A window is a hit if:
+  - its printed rate is at most 0.25,
+  - some key gives a rate of at least 0.60, and
+  - that key yields at least 3 distinct English words.
+
+**Calibration** (synthetic only; `src/grid_v7b.py`, `results/grid_v7b.json`):
+- 0.000 false hits per page on 48 letter-shuffled real OCR pages
+- 0.99 recall on 150 synthetic Caesar/Atbash messages of 8–30 words inserted into real OCR pages
+
+**Confirmation.** Unchanged: the v5.1 simple-key criterion with 20 shuffled controls.
+
+**Test sets.** Clay's book (independent) and the 1875-05-26 Herald control are evaluated after freezing.
