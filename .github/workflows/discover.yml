@@ -1,0 +1,17 @@
+name: discover-batches
+on:
+  workflow_dispatch:
+    inputs:
+      y0: {default: '1868'}
+      y1: {default: '1880'}
+      pages: {default: '2'}
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: timeout 1700 python3 src/discover_batches.py ${{ inputs.y0 }} ${{ inputs.y1 }} ${{ inputs.pages }} 45 || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: herald-batches, path: herald_batches.json}
