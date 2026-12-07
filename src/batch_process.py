@@ -1,7 +1,7 @@
 """Stream a Chronicling America bulk-OCR batch (tar.bz2) from stdin and run the frozen v7 shift-scan detector on
 selected pages (LCCN filter, page-sequence filter). Usage:
   curl URL | python3 batch_process.py BATCH OUTDIR BUDGET_SECONDS LCCN|any SEQS(e.g. 1 or 1,2 or any)"""
-import sys,tarfile,json,os,time
+import sys,tarfile,json,os,time,re
 sys.path.insert(0,os.path.dirname(__file__))
 import shiftscan_fast as F
 name,out,BUDGET,LCCN,SEQS=sys.argv[1],sys.argv[2],float(sys.argv[3]),sys.argv[4],sys.argv[5]
@@ -13,9 +13,12 @@ for m in tf:
     if not m.isfile() or not m.name.endswith('ocr.txt'): continue
     stats['pages_seen']+=1
     parts=m.name.split('/')
-    try:
-        i=parts.index('data'); lccn=parts[i+1]; issue=parts[i+3]; seq=int(parts[i+4])
-    except Exception: continue
+    if len(stats.setdefault('sample_names',[]))<5: stats['sample_names'].append(m.name)
+    lccn=next((p for p in parts if re.fullmatch(r'sn\d+',p)),None)
+    issue=next((p for p in parts if re.fullmatch(r'\d{10}',p)),None)
+    try: seq=int(re.sub(r'\D','',parts[-2]) or -1)
+    except Exception: seq=-1
+    if not lccn or not issue: continue
     if LCCN!='any' and lccn!=LCCN: continue
     if seqs and seq not in seqs: continue
     if time.time()-T0>BUDGET: break
