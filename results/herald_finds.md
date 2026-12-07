@@ -1,0 +1,28 @@
+# New York Herald finds (bulk-OCR scan, front pages)
+
+## 1870-12-11, p.1, "PERSONAL" column: Caesar shift 7 (detector v7, also v7.1)
+
+OCR as printed (batch dlc_juneberry_ver01, sn83030313/1870/12/11/ed-1/seq-1):
+
+    TPUXPL.-TI.XA TL TVCKHP ZOTL W8HJL DA
+    aoylx P. M. ura slhcl dhyk, dolu. A.
+
+Each letter shifted back by 7 gives `MINQIE.-MB.QT ME MOVDAI SHME P8ACE WT threq I. F. nkt leave ward, when. T.`
+After correcting the obvious OCR errors (X→U, I→E, C→V, K→D, J→E, D→H, y→v, k→r):
+
+> **MINNIE.—MEET ME MONDAY SAME PLACE AT THREE P.M. IF NOT, LEAVE WORD WHEN. T.**
+
+"P. M." is printed unenciphered.
+
+**Status.** Detected automatically. It did **not** pass the pre-registered automatic confirmation: OCR damage held the fuzzy rate to 0.56, and it did not beat the shuffled controls by at least 0.20. The reading above is a manual reading, made by the AI model running this project, and we do not claim it as an automatic solution. We have not checked whether the ad appears in existing catalogues.
+
+## Scan coverage
+
+Five bulk-OCR batches (goldenglow, houseleek, juneberry, itchweed, fairymoss) gave 5,019 Herald front pages, mostly 1863–1875, with a sparse tail back to 1844.
+
+| Detector | Candidates | Confirmed automatically | Genuine on manual reading |
+|---|---|---|---|
+| v7 | 2 | 0 | 1 (1870-12-11) |
+| v7.1 | 4 | 0 | 1 (the same ad) |
+
+The 1875-05-26 positive control is not on these pages: its batch has not been scanned.

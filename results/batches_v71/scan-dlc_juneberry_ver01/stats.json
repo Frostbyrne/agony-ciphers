@@ -1,0 +1,22 @@
+{
+ "batch": "dlc_juneberry_ver01",
+ "lccn": "sn83030313",
+ "seqs": "1",
+ "pages_seen": 10310,
+ "pages_scanned": 918,
+ "completed": true,
+ "detector": "v7 shiftscan (frozen) + v7.1 (R_MIN 0.5, tuned on 1875 control)",
+ "sample_names": [
+  "sn83030313/1865/10/01/ed-1/seq-1/ocr.txt",
+  "sn83030313/1865/10/01/ed-1/seq-2/ocr.txt",
+  "sn83030313/1865/10/01/ed-1/seq-3/ocr.txt",
+  "sn83030313/1865/10/01/ed-1/seq-4/ocr.txt",
+  "sn83030313/1865/10/01/ed-1/seq-5/ocr.txt"
+ ],
+ "seconds": 513.4645626544952,
+ "n_issues": 918,
+ "date_range": [
+  "1865-10-01",
+  "1874-12-31"
+ ]
+}

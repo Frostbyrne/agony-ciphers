@@ -60,7 +60,20 @@ Ads detected and solved by v6:
 | #1762 | yes | caesar2 | ✓ | `no matter. FCTNKPT. cnh,. K. yknn. dg. ev. vfg. It` | *lm kyrrcp darlinr alf i will be ct tde great western dotel at six on w* |
 | #1767 | yes | caesar2 | ✓ | `to ye. Loyal je serai durant ma vie. FCTNKPTCNH. U` | *rm wc jmwyj hc qcpyg bspylr ky tgc darlinralf sorrw wou are ill senr a* |
 
-HERALD_SECTION
+## New York Herald front pages, 1863–1875 (5,019 pages)
+
+The pre-registered v5.1 detector, which reaches low recall on Clay's clean text, was unusable on real Herald OCR. It flagged about 0.5 OCR-garbage segments per page, and v6 flagged about 21.
+
+We therefore froze **v7**, a shift-scan detector. It looks for windows of 10 tokens that are not English as printed but become English under some Caesar or Atbash key.
+- **Synthetic calibration:** 0 false hits per letter-shuffled page and 99% recall.
+- **Clay:** 82% recall on simple-key ads.
+
+v7 missed our one real-OCR positive control: OCR damage held the true reading to an English-word rate of 0.50. So we also report **v7.1** (threshold 0.50), which was tuned on that control.
+
+**Result:** 2 candidates (v7) and 4 (v7.1) from 5,019 front pages. None passed automatic confirmation. One is a genuine Caesar-7 personal (11 Dec 1870):
+*"MINNIE.—MEET ME MONDAY SAME PLACE AT THREE P.M. IF NOT, LEAVE WORD WHEN. T."* Details: `results/herald_finds.md`.
+
+The low yield reflects two things: real enciphered personals were rare in these years, and OCR damage limits recall. We cannot yet separate the two.
 
 ## Limitations
 
