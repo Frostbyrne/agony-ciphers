@@ -1,0 +1,33 @@
+name: chronam-batch-scan
+on:
+  workflow_dispatch:
+    inputs:
+      batches:
+        description: 'JSON list of bulk-OCR batch names'
+        required: true
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        batch: ${{ fromJSON(inputs.batches) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - name: check access (abort on bot challenge)
+        run: |
+          code=$(curl -s -o /dev/null -w '%{http_code}' -I -A 'agony-cipher-research/0.1 (academic research; bulk data)' "https://chroniclingamerica.loc.gov/data/ocr/${{ matrix.batch }}.tar.bz2")
+          echo "HTTP $code"; if [ "$code" != "200" ]; then echo "not 200 - stopping (respecting access controls)"; exit 1; fi
+      - name: stream and detect
+        run: |
+          set -o pipefail
+          timeout 1500 bash -c "curl -sfL -A 'agony-cipher-research/0.1 (academic research; bulk data)' https://chroniclingamerica.loc.gov/data/ocr/${{ matrix.batch }}.tar.bz2 | python3 src/batch_process.py ${{ matrix.batch }} out" || echo "partial (timeout)"
+          python3 src/batch_confirm.py out || true
+      - uses: actions/upload-artifact@v4
+        with:
+          name: scan-${{ matrix.batch }}
+          path: out/

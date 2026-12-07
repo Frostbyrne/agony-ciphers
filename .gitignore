@@ -1,7 +1,5 @@
 data/lang/
 data/meta/
-data/langmodels.json
-data/quadgrams_en.f32
 __pycache__/
 results/*.log
 data/pages/
