@@ -1,0 +1,325 @@
+{
+ "n_ads": 1768,
+ "truth": [
+  1247,
+  1248,
+  1249,
+  1250,
+  1387,
+  1454,
+  1561,
+  1650,
+  1651,
+  1660,
+  1666,
+  1670,
+  1680,
+  1681,
+  1696,
+  1697,
+  1698,
+  1701,
+  1702,
+  1703,
+  1705,
+  1731,
+  1734,
+  1735,
+  1739,
+  1747,
+  1762,
+  1764,
+  1765,
+  1767
+ ],
+ "detected": [
+  236,
+  425,
+  1387,
+  1454,
+  1680,
+  1762
+ ],
+ "tp": [
+  1387,
+  1454,
+  1680,
+  1762
+ ],
+ "diagnosis": {
+  "1247": {
+   "detected": false,
+   "why": [
+    "page_q",
+    "no_opaque_segment(>=6 tokens,>=40 letters,local_q)"
+   ],
+   "ad": "W. W. S.--Zy epfdlj I dpye wpeepc ez mjcyp qzc jzf--xlj I daplv qfwwj zy\nlww xleepcd le es"
+  },
+  "1248": {
+   "detected": false,
+   "why": [
+    "page_q",
+    "no_opaque_segment(>=6 tokens,>=40 letters,local_q)"
+   ],
+   "ad": "W. W. S.--Sxhrdktg hdbtiwxjv “Imwxqxixde axyt” udg--. Pcdewtg\npsktgexhtbtci.--Q N G C T."
+  },
+  "1249": {
+   "detected": false,
+   "why": [
+    "no_opaque_segment(>=6 tokens,>=40 letters,local_q)"
+   ],
+   "ad": "T Y D E L D.--zq zzlyz ez nlyepcmfcj, I estyv jzf sld xfns mpiipc delj\nle syxp lyd xtyd jz"
+  },
+  "1250": {
+   "detected": false,
+   "why": [
+    "page_q",
+    "no_opaque_segment(>=6 tokens,>=40 letters,local_q)"
+   ],
+   "ad": "W. W. S.--Fyetw jzfc qlespc lydpcd I hzye ldv jzf ez aczgp jzf wzgp\nxpepfdlj ytrse le yyp "
+  },
+  "1387": {
+   "detected": true,
+   "why": [
+    "seg:ACCEPTED"
+   ],
+   "ad": "L’ABBANDONATA.--Bmfybo esb Spdigpsu sfqpsufe efbe. J tbx zpv zftufsebz\nNpbuf wbjomz tfbsdi"
+  },
+  "1454": {
+   "detected": true,
+   "why": [
+    "seg:ACCEPTED"
+   ],
+   "ad": "TO A. C.--Cpof up gistu kpjou ublfo pvu zftufsebz--Dimpspgpsn--sfhjnft\nbmpof qsfwfoufe nf "
+  },
+  "1561": {
+   "detected": false,
+   "why": [
+    "no_opaque_segment(>=6 tokens,>=40 letters,local_q)"
+   ],
+   "ad": "1 2. 9.--15 22 7, 14 22, 8 22 13 23, 24 12 9 9 22 8 11 12 13 23 22 13 24\n22, 4 18 7 19, 9 "
+  },
+  "1650": {
+   "detected": false,
+   "why": [
+    "seg:profile"
+   ],
+   "ad": "ONE.--nx--hr hkk; cn mns khjd sn kdaud xds. Gnv knmf mnshbd vntke xnt\nvams udqx jhmc sgntf"
+  },
+  "1651": {
+   "detected": false,
+   "why": [
+    "seg:profile"
+   ],
+   "ad": "ONE.--Amx cax aesdq sgd svdksg fkae sn ldds, fn vgdqd, ame ar knmf ar\nxnt khjd. Aesdq h fn"
+  },
+  "1660": {
+   "detected": false,
+   "why": [
+    "no_opaque_segment(>=6 tokens,>=40 letters,local_q)"
+   ],
+   "ad": "ONE.--Hpu 2 opuft--tpssy zpv xfsf tp jmm--ipqf rvjuf xfmm opx--mpoh x6z\npo kpvsofz--wfsz n"
+  },
+  "1666": {
+   "detected": false,
+   "why": [
+    "no_opaque_segment(>=6 tokens,>=40 letters,local_q)"
+   ],
+   "ad": "ONE hpu uxp gppmt uijt ujnf yuyou tuare fuan suotulher.--S. H. H."
+  },
+  "1670": {
+   "detected": false,
+   "why": [
+    "no_opaque_segment(>=6 tokens,>=40 letters,local_q)"
+   ],
+   "ad": "ONE.--Cmm opuft sfdfjwfe--hmbe zpv bsf rvjuf xfmm--buo--hppe ofxt\ngspn--jo upmfsbcmf hppe "
+  },
+  "1680": {
+   "detected": true,
+   "why": [
+    "seg:ACCEPTED"
+   ],
+   "ad": "ONE.--wfsz tpssz zpv izwf cffo tp jmm--tizmm cf hmze up ifzs zpv zsf\nrvjuf xfmm zhzjo--op "
+  },
+  "1681": {
+   "detected": false,
+   "why": [
+    "no_opaque_segment(>=6 tokens,>=40 letters,local_q)"
+   ],
+   "ad": "ONE.--hpu opuf--tibmm cf bu uif qmbdf obnfe po uifuxfouzgjstu pg uijt\nnpoui--up tbwf ujnd "
+  },
+  "1696": {
+   "detected": false,
+   "why": [
+    "page_q",
+    "no_opaque_segment(>=6 tokens,>=40 letters,local_q)"
+   ],
+   "ad": "ONE.--vntkc xnt khjd sn ldds mnv hmrsdzc ne shld mzldc. h edzq h rgzkk\nmns ad zakd sn cn r"
+  },
+  "1697": {
+   "detected": false,
+   "why": [
+    "page_q",
+    "no_opaque_segment(>=6 tokens,>=40 letters,local_q)"
+   ],
+   "ad": "ONE.--Kds sghmfr qdlzhm zr sgdx vdqd--he vd bzm ldds zs sgd shld\nnqhfhmzkkx mzldc vd vhkk-"
+  },
+  "1698": {
+   "detected": false,
+   "why": [
+    "page_q",
+    "no_opaque_segment(>=6 tokens,>=40 letters,local_q)"
+   ],
+   "ad": "ONE.--Sghmfr bzmmns qdlzhm zr sgdx vdqd. Bzmmns bnld sn okzbd mzldc. Zkk\nhr chr-bnudqdc. S"
+  },
+  "1701": {
+   "detected": false,
+   "why": [
+    "page_q",
+    "no_opaque_segment(>=6 tokens,>=40 letters,local_q)"
+   ],
+   "ad": "SKZPCJJY. Bcyp Dyllw, kccr wmsp bgqrpyarcb dpgclb zclcyrf rfc ugjjmu\nzwrfc jyic. Pmu slbcp"
+  },
+  "1702": {
+   "detected": false,
+   "why": [
+    "page_q",
+    "no_opaque_segment(>=6 tokens,>=40 letters,local_q)"
+   ],
+   "ad": "ONE.--vhkk ldds nm lnmcyx mdws--he xnt khjd--kds ld jmnv--cn mns qdlzhm\nhm okzbd mzldc--ld"
+  },
+  "1703": {
+   "detected": false,
+   "why": [
+    "page_q",
+    "no_opaque_segment(>=6 tokens,>=40 letters,local_q)"
+   ],
+   "ad": "ONE.--Xnt rzx xnt vhkk bnld he H khjd; vghbg knnjr zr he xnt chc mns\nbzqd; he rn oqzx cn m"
+  },
+  "1705": {
+   "detected": false,
+   "why": [
+    "page_q",
+    "no_opaque_segment(>=6 tokens,>=40 letters,local_q)"
+   ],
+   "ad": "VNCSFMMB.--Efbs gbooz ep xsjuf epou lopx xibu up nblf pg zpvs tjmfodf\nzpvss cjdzjmf."
+  },
+  "1731": {
+   "detected": false,
+   "why": [
+    "no_opaque_segment(>=6 tokens,>=40 letters,local_q)"
+   ],
+   "ad": "N. D. to PRIMA-DONNA.--L. B. H. B. A. Y. L. G. V. Y. Y. Q R. N. G. W. Y.\nR. G. G. R. E. S."
+  },
+  "1734": {
+   "detected": false,
+   "why": [
+    "page_q",
+    "no_opaque_segment(>=6 tokens,>=40 letters,local_q)"
+   ],
+   "ad": "FRANKENSTEIN.--Wjshg grws ikwh uja afv vp dnm eg ddwulqvv cobyihtf hxfq\nko jgspco lp dduf "
+  },
+  "1735": {
+   "detected": false,
+   "why": [
+    "page_q",
+    "no_opaque_segment(>=6 tokens,>=40 letters,local_q)"
+   ],
+   "ad": "FRANKENSTEIN--oguwgs ugdhkwhf ddtpokoh ufwvmhf nb epxii zqmo ubuci kgsh\nko pcz vjbon j wtz"
+  },
+  "1739": {
+   "detected": false,
+   "why": [
+    "seg:ic"
+   ],
+   "ad": "FRANKENSTEIN -- -- gqow vsb hpu rvenjf eputfvr-pqffqef zcjw hpu tfdupqu\nj ikog dz fjbqef l"
+  },
+  "1747": {
+   "detected": false,
+   "why": [
+    "seg:ic+profile"
+   ],
+   "ad": "TRUBNER.--rpf l vilpl vq uzq or ybv vihtf d jboh tkqfw yjwj ukg elcsb kg\nvq erpu zqsua ehc"
+  },
+  "1762": {
+   "detected": true,
+   "why": [
+    "seg:ACCEPTED"
+   ],
+   "ad": "FCTNKPT. cnh,. K. yknn. dg. ev. vfg. Itgcv. Yguvgtp. Fqvgn. cv. ukz. qp.\nYgfpgufcy. Pgnnkg"
+  },
+  "1764": {
+   "detected": false,
+   "why": [
+    "page_q",
+    "no_opaque_segment(>=6 tokens,>=40 letters,local_q)"
+   ],
+   "ad": "E. rave ramap eh efkvc devh qn cqzv wahhav. Stc fqh hegu sfhavaih sf\ncqzv eddaevefga? Tasv"
+  },
+  "1765": {
+   "detected": false,
+   "why": [
+    "page_q",
+    "no_opaque_segment(>=6 tokens,>=40 letters,local_q)"
+   ],
+   "ad": "E. qf dvqlw efp facv kexa. Devhc iyvqnzwqzi jzh kgh hta jveii. Devgav!!\nNexswc rave iqnhef"
+  },
+  "1767": {
+   "detected": false,
+   "why": [
+    "no_opaque_segment(>=6 tokens,>=40 letters,local_q)"
+   ],
+   "ad": "FCTNKPTCNH.--Uqtty yqw ctg knn ugpt cp cfftguu vjcx k ocy ytkvg gxgty\nvjkpy ucetq in vjg i"
+  }
+ },
+ "solved": {
+  "236": {
+   "in_truth": false,
+   "solved": false,
+   "method": "mono_solver",
+   "rate": 0.19,
+   "text": "Emlhg July (to Fmlih hipo). E pqig Sepr. nhkp Octr. Fatty Fhknom lpgh mlgk in Dagi Fmohp mpqn. mqho. kiqn to Emlhg Fogpm mioq. gpl in ihmo ogpm mioq. Fkqpo mqho olhi Emig. Chgo is (Fnhmp mpoh hipo.) Lass. y Fihkq npinq omnl de W. W. shall be",
+   "decryption": "pedto ckdu gs medat tars p riao lprw nthr sfgw myggu mthnse drot edoh an byoa mestr erin eits hain gs pedto msore easi ord an ates sore easi mhirs eits sdta peao ftos al mnter erst tars dyll u mathi nrani send bp x x ltydd vp"
+  },
+  "425": {
+   "in_truth": false,
+   "solved": true,
+   "method": "caesar5",
+   "rate": 0.79,
+   "text": "soon. Ed. rd mjfwy nx xnhp mfaj n ywnji yt kwfrj fs jcugfifynts ktw dtz, gzy hfssty. Xnq jshj nx xfsjxy nk ymf ywzj nx sty xzx jhyji; nk ny nx, fgg xytwnjx bngg gj xnkyji yt ymj gtyytr. It dtz wjrjrgjw tzw htzxns x hnwxy uwtutxnynts: ymnsp th ny. my heart is",
+   "decryption": "njji zy my heart is sick have i tried to frame an expbadation for you but cannot sil ence is sanest if tha true is not sus ected if it is abb stories wibb be sifted to the bottom do you remember our cousin s cirst proposition think oc it ht czvmo dn"
+  },
+  "1387": {
+   "in_truth": true,
+   "solved": true,
+   "method": "caesar1",
+   "rate": 0.65,
+   "text": "instead. esb Spdigpsu sfqpsufe efbe. J tbx zpv zftufsebz Npbuf wbjomz tfbsdife ufo zfbst Mea culpa! Mea culpa!",
+   "decryption": "hmrsdzc dra rochfort reported dead i saw you yesterday moate vainly searched ten years ldz btkoz ldz btkoz"
+  },
+  "1454": {
+   "in_truth": true,
+   "solved": true,
+   "method": "caesar1",
+   "rate": 0.88,
+   "text": "as shame. TO A. up gistu kpjou ublfo pvu bmpof qsfwfoufe nf nz qspnjtf up",
+   "decryption": "zr rgzld sn z to fhrst joint taken out alone prevented me my promise to"
+  },
+  "1680": {
+   "in_truth": true,
+   "solved": true,
+   "method": "caesar1",
+   "rate": 0.93,
+   "text": "tpssz zpv izwf cffo tp cf hmze up ifzs zpv zsf rvjuf xfmm tjho pg tqsjoh ljve uipvhiut.",
+   "decryption": "sorry you hyve been so be glyd to heyr you yre quite well sign of spring kiud thoughts"
+  },
+  "1762": {
+   "in_truth": true,
+   "solved": true,
+   "method": "caesar2",
+   "rate": 0.67,
+   "text": "no matter. FCTNKPT. cnh,. K. yknn. dg. ev. vfg. Itgcv. Yguvgtp. Fqvgn. cv. ukz. qp. Ygfpgufcy. Pgnnkg. M. to Dolce",
+   "decryption": "lm kyrrcp darlinr alf i will be ct tde great western dotel at six on wednesdaw nellie k rm bmjac"
+  }
+ }
+}

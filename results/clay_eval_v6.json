@@ -1,0 +1,433 @@
+{
+ "n_ads": 1768,
+ "truth": [
+  1247,
+  1248,
+  1249,
+  1250,
+  1387,
+  1454,
+  1561,
+  1650,
+  1651,
+  1660,
+  1666,
+  1670,
+  1680,
+  1681,
+  1696,
+  1697,
+  1698,
+  1701,
+  1702,
+  1703,
+  1705,
+  1731,
+  1734,
+  1735,
+  1739,
+  1747,
+  1762,
+  1764,
+  1765,
+  1767
+ ],
+ "detected": [
+  236,
+  425,
+  463,
+  464,
+  474,
+  481,
+  482,
+  483,
+  539,
+  1247,
+  1454,
+  1455,
+  1680,
+  1681,
+  1696,
+  1697,
+  1698,
+  1762,
+  1767
+ ],
+ "tp": [
+  1247,
+  1454,
+  1680,
+  1681,
+  1696,
+  1697,
+  1698,
+  1762,
+  1767
+ ],
+ "diagnosis": {
+  "1247": {
+   "detected": true,
+   "why": [
+    "seg:ACCEPTED"
+   ],
+   "ad": "W. W. S.--Zy epfdlj I dpye wpeepc ez mjcyp qzc jzf--xlj I daplv qfwwj zy\nlww xleepcd le es"
+  },
+  "1248": {
+   "detected": false,
+   "why": [
+    "no_opaque_segment(>=6 tokens,>=40 letters,local_q)"
+   ],
+   "ad": "W. W. S.--Sxhrdktg hdbtiwxjv “Imwxqxixde axyt” udg--. Pcdewtg\npsktgexhtbtci.--Q N G C T."
+  },
+  "1249": {
+   "detected": false,
+   "why": [
+    "no_opaque_segment(>=6 tokens,>=40 letters,local_q)"
+   ],
+   "ad": "T Y D E L D.--zq zzlyz ez nlyepcmfcj, I estyv jzf sld xfns mpiipc delj\nle syxp lyd xtyd jz"
+  },
+  "1250": {
+   "detected": false,
+   "why": [
+    "no_opaque_segment(>=6 tokens,>=40 letters,local_q)"
+   ],
+   "ad": "W. W. S.--Fyetw jzfc qlespc lydpcd I hzye ldv jzf ez aczgp jzf wzgp\nxpepfdlj ytrse le yyp "
+  },
+  "1387": {
+   "detected": false,
+   "why": [
+    "seg:profile"
+   ],
+   "ad": "L’ABBANDONATA.--Bmfybo esb Spdigpsu sfqpsufe efbe. J tbx zpv zftufsebz\nNpbuf wbjomz tfbsdi"
+  },
+  "1454": {
+   "detected": true,
+   "why": [
+    "seg:ACCEPTED"
+   ],
+   "ad": "TO A. C.--Cpof up gistu kpjou ublfo pvu zftufsebz--Dimpspgpsn--sfhjnft\nbmpof qsfwfoufe nf "
+  },
+  "1561": {
+   "detected": false,
+   "why": [
+    "no_opaque_segment(>=6 tokens,>=40 letters,local_q)"
+   ],
+   "ad": "1 2. 9.--15 22 7, 14 22, 8 22 13 23, 24 12 9 9 22 8 11 12 13 23 22 13 24\n22, 4 18 7 19, 9 "
+  },
+  "1650": {
+   "detected": false,
+   "why": [
+    "seg:profile"
+   ],
+   "ad": "ONE.--nx--hr hkk; cn mns khjd sn kdaud xds. Gnv knmf mnshbd vntke xnt\nvams udqx jhmc sgntf"
+  },
+  "1651": {
+   "detected": false,
+   "why": [
+    "seg:profile"
+   ],
+   "ad": "ONE.--Amx cax aesdq sgd svdksg fkae sn ldds, fn vgdqd, ame ar knmf ar\nxnt khjd. Aesdq h fn"
+  },
+  "1660": {
+   "detected": false,
+   "why": [
+    "seg:profile"
+   ],
+   "ad": "ONE.--Hpu 2 opuft--tpssy zpv xfsf tp jmm--ipqf rvjuf xfmm opx--mpoh x6z\npo kpvsofz--wfsz n"
+  },
+  "1666": {
+   "detected": false,
+   "why": [
+    "no_opaque_segment(>=6 tokens,>=40 letters,local_q)"
+   ],
+   "ad": "ONE hpu uxp gppmt uijt ujnf yuyou tuare fuan suotulher.--S. H. H."
+  },
+  "1670": {
+   "detected": false,
+   "why": [
+    "no_opaque_segment(>=6 tokens,>=40 letters,local_q)"
+   ],
+   "ad": "ONE.--Cmm opuft sfdfjwfe--hmbe zpv bsf rvjuf xfmm--buo--hppe ofxt\ngspn--jo upmfsbcmf hppe "
+  },
+  "1680": {
+   "detected": true,
+   "why": [
+    "seg:ACCEPTED"
+   ],
+   "ad": "ONE.--wfsz tpssz zpv izwf cffo tp jmm--tizmm cf hmze up ifzs zpv zsf\nrvjuf xfmm zhzjo--op "
+  },
+  "1681": {
+   "detected": true,
+   "why": [
+    "seg:ACCEPTED"
+   ],
+   "ad": "ONE.--hpu opuf--tibmm cf bu uif qmbdf obnfe po uifuxfouzgjstu pg uijt\nnpoui--up tbwf ujnd "
+  },
+  "1696": {
+   "detected": true,
+   "why": [
+    "seg:ACCEPTED"
+   ],
+   "ad": "ONE.--vntkc xnt khjd sn ldds mnv hmrsdzc ne shld mzldc. h edzq h rgzkk\nmns ad zakd sn cn r"
+  },
+  "1697": {
+   "detected": true,
+   "why": [
+    "seg:ACCEPTED"
+   ],
+   "ad": "ONE.--Kds sghmfr qdlzhm zr sgdx vdqd--he vd bzm ldds zs sgd shld\nnqhfhmzkkx mzldc vd vhkk-"
+  },
+  "1698": {
+   "detected": true,
+   "why": [
+    "seg:ACCEPTED"
+   ],
+   "ad": "ONE.--Sghmfr bzmmns qdlzhm zr sgdx vdqd. Bzmmns bnld sn okzbd mzldc. Zkk\nhr chr-bnudqdc. S"
+  },
+  "1701": {
+   "detected": false,
+   "why": [
+    "seg:ic+profile"
+   ],
+   "ad": "SKZPCJJY. Bcyp Dyllw, kccr wmsp bgqrpyarcb dpgclb zclcyrf rfc ugjjmu\nzwrfc jyic. Pmu slbcp"
+  },
+  "1702": {
+   "detected": false,
+   "why": [
+    "seg:ic+profile"
+   ],
+   "ad": "ONE.--vhkk ldds nm lnmcyx mdws--he xnt khjd--kds ld jmnv--cn mns qdlzhm\nhm okzbd mzldc--ld"
+  },
+  "1703": {
+   "detected": false,
+   "why": [
+    "seg:ic+profile"
+   ],
+   "ad": "ONE.--Xnt rzx xnt vhkk bnld he H khjd; vghbg knnjr zr he xnt chc mns\nbzqd; he rn oqzx cn m"
+  },
+  "1705": {
+   "detected": false,
+   "why": [
+    "seg:ic+profile"
+   ],
+   "ad": "VNCSFMMB.--Efbs gbooz ep xsjuf epou lopx xibu up nblf pg zpvs tjmfodf\nzpvss cjdzjmf."
+  },
+  "1731": {
+   "detected": false,
+   "why": [
+    "no_opaque_segment(>=6 tokens,>=40 letters,local_q)"
+   ],
+   "ad": "N. D. to PRIMA-DONNA.--L. B. H. B. A. Y. L. G. V. Y. Y. Q R. N. G. W. Y.\nR. G. G. R. E. S."
+  },
+  "1734": {
+   "detected": false,
+   "why": [
+    "seg:ic+profile"
+   ],
+   "ad": "FRANKENSTEIN.--Wjshg grws ikwh uja afv vp dnm eg ddwulqvv cobyihtf hxfq\nko jgspco lp dduf "
+  },
+  "1735": {
+   "detected": false,
+   "why": [
+    "seg:ic+profile"
+   ],
+   "ad": "FRANKENSTEIN--oguwgs ugdhkwhf ddtpokoh ufwvmhf nb epxii zqmo ubuci kgsh\nko pcz vjbon j wtz"
+  },
+  "1739": {
+   "detected": false,
+   "why": [
+    "seg:ic"
+   ],
+   "ad": "FRANKENSTEIN -- -- gqow vsb hpu rvenjf eputfvr-pqffqef zcjw hpu tfdupqu\nj ikog dz fjbqef l"
+  },
+  "1747": {
+   "detected": false,
+   "why": [
+    "seg:ic+profile"
+   ],
+   "ad": "TRUBNER.--rpf l vilpl vq uzq or ybv vihtf d jboh tkqfw yjwj ukg elcsb kg\nvq erpu zqsua ehc"
+  },
+  "1762": {
+   "detected": true,
+   "why": [
+    "seg:ACCEPTED"
+   ],
+   "ad": "FCTNKPT. cnh,. K. yknn. dg. ev. vfg. Itgcv. Yguvgtp. Fqvgn. cv. ukz. qp.\nYgfpgufcy. Pgnnkg"
+  },
+  "1764": {
+   "detected": false,
+   "why": [
+    "seg:profile"
+   ],
+   "ad": "E. rave ramap eh efkvc devh qn cqzv wahhav. Stc fqh hegu sfhavaih sf\ncqzv eddaevefga? Tasv"
+  },
+  "1765": {
+   "detected": false,
+   "why": [
+    "seg:profile"
+   ],
+   "ad": "E. qf dvqlw efp facv kexa. Devhc iyvqnzwqzi jzh kgh hta jveii. Devgav!!\nNexswc rave iqnhef"
+  },
+  "1767": {
+   "detected": true,
+   "why": [
+    "seg:ACCEPTED"
+   ],
+   "ad": "FCTNKPTCNH.--Uqtty yqw ctg knn ugpt cp cfftguu vjcx k ocy ytkvg gxgty\nvjkpy ucetq in vjg i"
+  }
+ },
+ "solved": {
+  "236": {
+   "in_truth": false,
+   "solved": false,
+   "method": "caesar0",
+   "rate": 0.11,
+   "text": "Emlhg July (to Fmlih hipo). E pqig Sepr. nhkp Octr. Fatty Fhknom lpgh mlgk in Dagi Fmohp mpqn. mqho. kiqn to Emlhg Fogpm mioq. gpl in ihmo ogpm mioq. Fkqpo mqho olhi Emig. Chgo is (Fnhmp mpoh hipo.) Lass. y Fihkq npinq omnl hipo. J. de W. W. M. YES. It",
+   "decryption": "emlhg july to fmlih hipo e pqig sepr nhkp octr fatty fhknom lpgh mlgk in dagi fmohp mpqn mqho kiqn to emlhg fogpm mioq gpl in ihmo ogpm mioq fkqpo mqho olhi emig chgo is fnhmp mpoh hipo lass y fihkq npinq omnl hipo j de w w m yes it"
+  },
+  "425": {
+   "in_truth": false,
+   "solved": true,
+   "method": "caesar5",
+   "rate": 0.75,
+   "text": "soon. Ed. CENERENTOLA. Zsyng rd mjfwy nx xnhp mfaj n ywnji yt kwfrj fs jcugfifynts ktw dtz, gzy hfssty. Xnq jshj nx xfsjxy nk ymf ywzj nx sty xzx jhyji; nk ny nx, fgg xytwnjx bngg gj xnkyji yt ymj gtyytr. It dtz wjrjrgjw tzw htzxns x hnwxy uwtutxnynts: ymnsp th ny. CENERENTOLA. Until my",
+   "decryption": "njji zy xzizmziojgv untib my heart is sick have i tried to frame an expbadation for you but cannot sil ence is sanest if tha true is not sus ected if it is abb stories wibb be sifted to the bottom do you remember our cousin s cirst proposition think oc it xzizmziojgv piodg ht"
+  },
+  "463": {
+   "in_truth": false,
+   "solved": true,
+   "method": "atbash",
+   "rate": 0.9,
+   "text": "figures nb wziormt blfi nfxs ximhloow nv kivkzirmt gl uloold nb nlgsvih olevw ivnzrmh. Ovg fa vevi pook rm ervd yovhhvw hzerln gl dsln blf wrivxg nv gsvm dv nzb rmwvvw fklm szkkrmvhh gvnklizo vgvimzo. Nb hrhgvi rh hzwob wrhgivhhvw, hsv hvmwh. svi olev. Nb yrigswzb rh gsv vovevmgs lu zftfhg. Yv mlg wrhzkk lrmgvw rn gsv urihg hslfow mlg zodzbh yirmt gsv ovggvi zh rgrh wruurxfog gl tvg gsvn rm gsv vezxg wzb. R mvevi hzd nb nlgsvi zugvi ovzermt blf, mlg vevm rm wvzgs zh gsv xtuurm dzh xolhvw yvuliv r ziirevw Dirgv gl nv zh lugvm zh blf xzm zh rgrh nb lmob kovzhfiv szev blfi JULY Glfg vhg xlnkirh! Vxireva vm xsruuiv vg ivmwva nlr nlm xizblm!! M. C. ANSWER to",
+   "decryption": "urtfivh my darling your much crnsolld me preparing to follow my mothers loved remains let uz ever kllp in view blessed saviom to whom you direct me then we may indeed upon happiness temporal eternal my sister is sadly distressed she sends her love my birthday is the eleventh of august be not disapp ointed im the first should not always bring the letter as itis difficult to get them in the evact day i never saw my mother after leaving you not even in death as the cgffin was closed before i arrived write to me as often as you can as itis my only pleasure have your qfob tout est compris ecrivez en chiffre et rendez moi mon crayon n x zmhdvi gl"
+  },
+  "464": {
+   "in_truth": false,
+   "solved": true,
+   "method": "atbash",
+   "rate": 0.9,
+   "text": "figures nb wziormt blfi nfxs ximhloow nv kivkzirmt gl uloold nb nlgsvih olevw ivnzrmh. Ovg fa vevi pook rm ervd yovhhvw hzerln gl dsln blf wrivxg nv gsvm dv nzb rmwvvw fklm szkkrmvhh gvnklizo vgvimzo. Nb hrhgvi rh hzwob wrhgivhhvw, hsv hvmwh. svi olev. Nb yrigswzb rh gsv vovevmgs lu zftfhg. Yv mlg wrhzkk lrmgvw rn gsv urihg hslfow mlg zodzbh yirmt gsv ovggvi zh rgrh wruurxfog gl tvg gsvn rm gsv vezxg wzb. R mvevi hzd nb nlgsvi zugvi ovzermt blf, mlg vevm rm wvzgs zh gsv xtuurm dzh xolhvw yvuliv r ziirevw Dirgv gl nv zh lugvm zh blf xzm zh rgrh nb lmob kovzhfiv szev blfi JULY Glfg vhg xlnkirh! Vxireva vm xsruuiv vg ivmwva nlr nlm xizblm!! M. C. ANSWER to",
+   "decryption": "urtfivh my darling your much crnsolld me preparing to follow my mothers loved remains let uz ever kllp in view blessed saviom to whom you direct me then we may indeed upon happiness temporal eternal my sister is sadly distressed she sends her love my birthday is the eleventh of august be not disapp ointed im the first should not always bring the letter as itis difficult to get them in the evact day i never saw my mother after leaving you not even in death as the cgffin was closed before i arrived write to me as often as you can as itis my only pleasure have your qfob tout est compris ecrivez en chiffre et rendez moi mon crayon n x zmhdvi gl"
+  },
+  "474": {
+   "in_truth": false,
+   "solved": true,
+   "method": "atbash",
+   "rate": 0.88,
+   "text": "restrictions. NB wziormtz Mvvw rhzb sld wvortsgvw rdzh gl ivxvrev blfi ovggvi wvzi ivnyizmxv lm nb yrigswzb. Ryvt blf mlg gl gsrmp rdilgv fmwvi xmb riirgzgrlm. Ruvzi nb ovggvih yvrmt ivzw yb lgsvih rxlmuzmvw nbhvou gl uxxgh vevmgh Rzn mid zg Znfoirv, mvzi Wfmpvow, Kvigshsriv blf szw yvggvi dirgy zh yvuliv. Rwrw mlg yoznv blf uli zwsvirmt gl blfi kilnrhy uli nzprmtrg ru blf pmvd glb tozwmvhh blfi ovggvih yirmt nv blf dlfow ulitrev zmb szhgrmvhh Tlw yovhh blf ili zoo prmwmvhh olev gsvb nzmruvhg. Rzn wldm sviv ivzwrmt znrw yvzfgrufo hxvmvib. Rdroo xloovxg uvimh sld hszoo Rhvmw gsvn. Trev nzt nb olev gvoo svi Rwlmg ztivv drgs svi zylfg svi xlmwfxg. Rszev mlg hoom lfi wvzi uirvmw Blfi ovggvi wrw mlg ziirev groo gsv hl Rxlfow mlg homw gsrh yvuliv dirgv hllm Rnzb zmhdvi lm gsv ru klhhryov zh vevi blfi EAST!!! bln",
+   "decryption": "ivhgirxgrlmh my darlinga need isay how delighted iwas to receive your letter dear rembrance on my birthday ibeg you not to think iwrote under cny irritation ifear my letters being read by others iconfaned myself to fccts events iam nrw at amulrie near dunkeld perthshire you had better writb as before idid not blame you for adhering to your promisb for makingit if you knew toy gladness your letters bring me you would forgive any hastiness god bless you ror all kindness love they manifest iam down here reading amid beautiful scenery iwill collect ferns how shall isend them give mag my love tell her idont agree with her about her conduct ihave not slln our dear friend your letter did not arrive till the so icould not slnd this before write soon imay answer on the if possible as ever your vzhg yom"
+  },
+  "481": {
+   "in_truth": false,
+   "solved": true,
+   "method": "atbash",
+   "rate": 0.68,
+   "text": "assi? TO A. Nb wzivrmt Z. R. znhfwwvmob xzoovw glolmwim kizb dirgv rnnvwrzzvob wrivxg blfi orggvi gi. W. M. klhgluurxv Xzeomwrhs Hgwvg Olmwlm R szw szwml grnvgl nzpv hvmw zmlgsvi xbksvi. zh vevi blfildm. FLO.",
+   "decryption": "zhhr gl z my dareing a i amsuddenly called tolondrn pray write immediaaely direct your litter tr d n postoffice cavlndish stdet london i had hadno timeto make send another cypher as ever yourown uol"
+  },
+  "482": {
+   "in_truth": false,
+   "solved": true,
+   "method": "atbash",
+   "rate": 0.68,
+   "text": "assi? TO A. Nb wzivrmt Z. R. znhfwwvmob xzoovw glolmwim kizb dirgv rnnvwrzzvob wrivxg blfi orggvi gi. W. M. klhgluurxv Xzeomwrhs Hgwvg Olmwlm R szw szwml grnvgl nzpv hvmw zmlgsvi xbksvi. zh vevi blfildm. FLO.",
+   "decryption": "zhhr gl z my dareing a i amsuddenly called tolondrn pray write immediaaely direct your litter tr d n postoffice cavlndish stdet london i had hadno timeto make send another cypher as ever yourown uol"
+  },
+  "483": {
+   "in_truth": false,
+   "solved": true,
+   "method": "atbash",
+   "rate": 0.68,
+   "text": "assi? TO A. Nb wzivrmt Z. R. znhfwwvmob xzoovw glolmwim kizb dirgv rnnvwrzzvob wrivxg blfi orggvi gi. W. M. klhgluurxv Xzeomwrhs Hgwvg Olmwlm R szw szwml grnvgl nzpv hvmw zmlgsvi xbksvi. zh vevi blfildm. FLO.",
+   "decryption": "zhhr gl z my dareing a i amsuddenly called tolondrn pray write immediaaely direct your litter tr d n postoffice cavlndish stdet london i had hadno timeto make send another cypher as ever yourown uol"
+  },
+  "539": {
+   "in_truth": false,
+   "solved": false,
+   "method": "mono_solver",
+   "rate": 0.21,
+   "text": "zusus klhxlyz bhf yzbi yhfl gu fhxdy eugn zbfi xifefilx flyuf lzbfly nuk Jeysuo. NORTH",
+   "decryption": "harar ysoisth eon thed tons la noict ualw hend idnundsi nstan shenst way butram wmpfo"
+  },
+  "1247": {
+   "in_truth": true,
+   "solved": true,
+   "method": "caesar11",
+   "rate": 0.82,
+   "text": "Tuesday. W. W. S. Zy epfdlj I dpye wpeepc ez mjcyp qzc jzf xlj I daplv qfwwj zy lww xleepcd le esp tyepcgtph? te xlj oz Rzzo ecfde ez xj wzgp I lx xtdpclmwp hspy xlj I rz ez nlyepcmfcj tq zywj ez wzzv le jzf. May W. W. S. Sxhrdktg hdbtiwxjv",
+   "decryption": "ijthspn l l h on teusay x sent letter to byrne for you may x speak fully on all matters at the interview it may do good trust to my love x am miserable when may x go to canterbury if only to look at you bpn l l h hmwgsziv wsqixlmyk"
+  },
+  "1454": {
+   "in_truth": true,
+   "solved": true,
+   "method": "caesar1",
+   "rate": 0.82,
+   "text": "as shame. TO A. C. Cpof up gistu kpjou ublfo pvu zftufsebz Dimpspgpsn sfhjnft bmpof qsfwfoufe nf gvmgj mmjoh nz qspnjtf up zpv Nzptpujt. May MO. D. C.",
+   "decryption": "zr rgzld sn z b bone to fhrst joint taken out yesterday chloroform regimes alone prevented me fulfi lling my promise to you myosotis lzx ln c b"
+  },
+  "1455": {
+   "in_truth": false,
+   "solved": true,
+   "method": "caesar1",
+   "rate": 0.82,
+   "text": "as shame. TO A. C. Cpof up gistu kpjou ublfo pvu zftufsebz Dimpspgpsn sfhjnft bmpof qsfwfoufe nf gvmgj mmjoh nz qspnjtf up zpv Nzptpujt. May MO. D. C.",
+   "decryption": "zr rgzld sn z b bone to fhrst joint taken out yesterday chloroform regimes alone prevented me fulfi lling my promise to you myosotis lzx ln c b"
+  },
+  "1680": {
+   "in_truth": true,
+   "solved": true,
+   "method": "caesar1",
+   "rate": 0.82,
+   "text": "photos. B. ONE. wfsz tpssz zpv izwf cffo tp jmm tizmm cf hmze up ifzs zpv zsf rvjuf xfmm zhzjo op tjho pg tqsjoh zfu wfsz ljve uipvhiut. ONE. hpu opuf tibmm cf bu uif qmbdf obnfe po uifuxfouzgjstu pg uijt npoui up tbwf ujnd nffu bt tppo bt zpv dbo xsjuf. POLISHED",
+   "decryption": "ognsnr a nmd very sorry you hyve been so ill shyll be glyd to heyr you yre quite well ygyin no sign of spring yet very kiud thoughts nmd got note shall be at the place named on thetwentyfirst of this month to save timc meet as soon as you can write onkhrgdc"
+  },
+  "1681": {
+   "in_truth": true,
+   "solved": true,
+   "method": "caesar1",
+   "rate": 0.82,
+   "text": "photos. B. ONE. wfsz tpssz zpv izwf cffo tp jmm tizmm cf hmze up ifzs zpv zsf rvjuf xfmm zhzjo op tjho pg tqsjoh zfu wfsz ljve uipvhiut. ONE. hpu opuf tibmm cf bu uif qmbdf obnfe po uifuxfouzgjstu pg uijt npoui up tbwf ujnd nffu bt tppo bt zpv dbo xsjuf. POLISHED",
+   "decryption": "ognsnr a nmd very sorry you hyve been so ill shyll be glyd to heyr you yre quite well ygyin no sign of spring yet very kiud thoughts nmd got note shall be at the place named on thetwentyfirst of this month to save timc meet as soon as you can write onkhrgdc"
+  },
+  "1696": {
+   "in_truth": true,
+   "solved": true,
+   "method": "caesar25",
+   "rate": 0.89,
+   "text": "ONE. vntkc xnt khjd sn ldds mnv hmrsdzc ne shld mzldc. h edzq h rgzkk mns ad zakd sn cn rn sgdm. bzmmns qdlzhm hm okzbd mzldc ldds ymx vgdqd xnx khjd. ONE. Kds sghmfr qdlzhm zr sgdx vdqd he vd bzm ldds zs sgd shld nqhfhmzkkx mzldc vd vhkk h vhkk kds xnt jmnv jhmc sgntfgsr zmc vhrgdr. ONE. Sghmfr bzmmns qdlzhm zr sgdx vdqd. Bzmmns bnld sn okzbd mzldc. Zkk hr chr bnudqdc. Sqtrs mn nmd. Jhmc sgntfgsr zmc vhrgdr. TO STRAY BUZWINGS.",
+   "decryption": "pof would you like to meet now instead of time named i fear i shall not be able to do so then cannot remain in place named meet zny where yoy like pof let things remain as they were if we can meet at the time originally named we will i will let you know kind thoughts and wishes pof things cannot remain as they were cannot come to place named all is dis covered trust no one kind thoughts and wishes up tusbz cvaxjoht"
+  },
+  "1697": {
+   "in_truth": true,
+   "solved": true,
+   "method": "caesar25",
+   "rate": 0.89,
+   "text": "ONE. vntkc xnt khjd sn ldds mnv hmrsdzc ne shld mzldc. h edzq h rgzkk mns ad zakd sn cn rn sgdm. bzmmns qdlzhm hm okzbd mzldc ldds ymx vgdqd xnx khjd. ONE. Kds sghmfr qdlzhm zr sgdx vdqd he vd bzm ldds zs sgd shld nqhfhmzkkx mzldc vd vhkk h vhkk kds xnt jmnv jhmc sgntfgsr zmc vhrgdr. ONE. Sghmfr bzmmns qdlzhm zr sgdx vdqd. Bzmmns bnld sn okzbd mzldc. Zkk hr chr bnudqdc. Sqtrs mn nmd. Jhmc sgntfgsr zmc vhrgdr. TO STRAY BUZWINGS.",
+   "decryption": "pof would you like to meet now instead of time named i fear i shall not be able to do so then cannot remain in place named meet zny where yoy like pof let things remain as they were if we can meet at the time originally named we will i will let you know kind thoughts and wishes pof things cannot remain as they were cannot come to place named all is dis covered trust no one kind thoughts and wishes up tusbz cvaxjoht"
+  },
+  "1698": {
+   "in_truth": true,
+   "solved": true,
+   "method": "caesar25",
+   "rate": 0.89,
+   "text": "ONE. vntkc xnt khjd sn ldds mnv hmrsdzc ne shld mzldc. h edzq h rgzkk mns ad zakd sn cn rn sgdm. bzmmns qdlzhm hm okzbd mzldc ldds ymx vgdqd xnx khjd. ONE. Kds sghmfr qdlzhm zr sgdx vdqd he vd bzm ldds zs sgd shld nqhfhmzkkx mzldc vd vhkk h vhkk kds xnt jmnv jhmc sgntfgsr zmc vhrgdr. ONE. Sghmfr bzmmns qdlzhm zr sgdx vdqd. Bzmmns bnld sn okzbd mzldc. Zkk hr chr bnudqdc. Sqtrs mn nmd. Jhmc sgntfgsr zmc vhrgdr. TO STRAY BUZWINGS.",
+   "decryption": "pof would you like to meet now instead of time named i fear i shall not be able to do so then cannot remain in place named meet zny where yoy like pof let things remain as they were if we can meet at the time originally named we will i will let you know kind thoughts and wishes pof things cannot remain as they were cannot come to place named all is dis covered trust no one kind thoughts and wishes up tusbz cvaxjoht"
+  },
+  "1762": {
+   "in_truth": true,
+   "solved": true,
+   "method": "caesar2",
+   "rate": 0.67,
+   "text": "no matter. FCTNKPT. cnh,. K. yknn. dg. ev. vfg. Itgcv. Yguvgtp. Fqvgn. cv. ukz. qp. Ygfpgufcy. Pgnnkg. M. to DOLCE.",
+   "decryption": "lm kyrrcp darlinr alf i will be ct tde great western dotel at six on wednesdaw nellie k rm bmjac"
+  },
+  "1767": {
+   "in_truth": true,
+   "solved": true,
+   "method": "caesar2",
+   "rate": 0.75,
+   "text": "to ye. Loyal je serai durant ma vie. FCTNKPTCNH. Uqtty yqw ctg knn ugpt cp cfftguu vjcx k ocy ytkvg gxgty vjkpy ucetq in vjg itcxg ecppqv cfxgtvkug cickp ugpf hkxg rqwpfu vq Fghtcy gzrgpugu cpf k ykun yckv. PGNNKG. THE",
+   "decryption": "rm wc jmwyj hc qcpyg bspylr ky tgc darlinralf sorrw wou are ill senr an address thav i maw write everw thinw sacro gl the grave cannot advertise again send five pounds to defraw expenses and i wisl wait nellie rfc"
+  }
+ }
+}

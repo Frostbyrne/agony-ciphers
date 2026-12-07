@@ -9,10 +9,11 @@ def _get(url,pause):
         except Exception as e:
             code=getattr(e,'code',None)
             if code==404: time.sleep(pause); return None
+            if code in (429,503): print('throttled',code,'- pausing 61 min',flush=True); time.sleep(3660); continue
             time.sleep(30*(t+1))
     return None
 def page_text(lccn,date,seq=1):
-    rj=_get(f'https://www.loc.gov/resource/{lccn}/{date}/ed-1/?sp={seq}&fo=json',3.2)
+    rj=_get(f'https://www.loc.gov/resource/{lccn}/{date}/ed-1/?sp={seq}&fo=json',4.0)
     ft=((rj or {}).get('resource') or {}).get('fulltext_file')
     if not ft: return None
     tj=_get(ft,0.5)
