@@ -26,3 +26,10 @@ Five bulk-OCR batches (goldenglow, houseleek, juneberry, itchweed, fairymoss) ga
 | v7.1 | 4 | 0 | 1 (the same ad) |
 
 The 1875-05-26 positive control is not on these pages: its batch has not been scanned.
+
+## Access log (2026-12-07)
+
+- Batch discovery for 1868–1870 returned only batches we had already scanned. These rotate by quarter: goldenglow covers Apr–Jun, itchweed Jul–Sep, juneberry Oct–Dec, and fairymoss Jan–Mar.
+- From 1871 on, loc.gov search returned HTTP 503 even with queries 45 s apart.
+- `/batches/<name>.json` returns HTTP 403, and the per-page `ocr.txt` endpoint refuses requests.
+- We stopped at each refusal, as LoC asks. Herald coverage after 1875 is therefore pending until access allows.
