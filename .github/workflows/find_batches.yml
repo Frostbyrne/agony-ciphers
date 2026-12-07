@@ -1,0 +1,16 @@
+name: find-batches
+on:
+  workflow_dispatch:
+    inputs:
+      lccn: {default: 'sn83030313'}
+      prefix: {default: 'dlc_'}
+jobs:
+  find:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: timeout 1700 python3 src/find_batches.py ${{ inputs.lccn }} ${{ inputs.prefix }} || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: found-batches, path: found_batches.json}
