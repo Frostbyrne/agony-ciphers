@@ -92,3 +92,12 @@ No further changes will be made before the production scan. Any later change wil
 **Confirmation.** Unchanged: the v5.1 simple-key criterion with 20 shuffled controls.
 
 **Test sets.** Clay's book (independent) and the 1875-05-26 Herald control are evaluated after freezing.
+
+## Amendment v7.1 (2026-12-07, after the first v7 bulk scan)
+
+**What happened.** v7 scanned 5,019 Herald front pages (1844–1875) and confirmed nothing. v7 also misses the 1875-05-26 positive control: OCR damage holds the true Caesar +1 reading to an English-word rate of 0.50, below R_MIN = 0.60.
+
+**Change.** v7.1 sets R_MIN = 0.50. Everything else is unchanged.
+- In the synthetic grid (`results/grid_v7b.json`), WIN 10 / MINLEN 4 / R_MIN 0.5 also gives 0.000 false hits per shuffled page, with 0.99 recall.
+
+**Disclosure.** This change was chosen after seeing the control, so the control is not independent evidence for v7.1. Both versions run side by side and are reported separately.

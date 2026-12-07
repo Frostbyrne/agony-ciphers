@@ -5,7 +5,7 @@ sys.path.insert(0,os.path.dirname(__file__)); import confirm as C
 out=sys.argv[1]; res=[]
 seen=set()
 for l in open(f'{out}/candidates.jsonl'):
-    c=json.loads(l); k=c['path']+c['text'][:50]
+    c=json.loads(l); k=c['path']+c.get('ver','')+c['text'][:50]
     if k in seen: continue
     seen.add(k)
     words=[re.sub(r'[^a-z]','',w.lower()) for w in c['text'].split()]; words=[w for w in words if w]
