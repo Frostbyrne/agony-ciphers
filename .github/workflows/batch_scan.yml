@@ -11,6 +11,9 @@ on:
       seqs:
         description: 'page sequence filter, e.g. 1 or 1,2 or any'
         default: '1'
+      mode:
+        description: 'v7 or personals'
+        default: 'v7'
 jobs:
   scan:
     runs-on: ubuntu-latest
@@ -31,8 +34,8 @@ jobs:
           echo "HTTP $code"; if [ "$code" != "200" ]; then echo "not 200 - stopping (respecting access controls)"; exit 1; fi
       - name: stream and detect
         run: |
-          curl -sfL -A 'agony-cipher-research/0.1 (academic research; bulk data)' https://chroniclingamerica.loc.gov/data/ocr/${{ matrix.batch }}.tar.bz2 | python3 src/batch_process.py ${{ matrix.batch }} out 1320 ${{ inputs.lccn }} ${{ inputs.seqs }} || true
-          python3 src/batch_confirm.py out || true
+          curl -sfL -A 'agony-cipher-research/0.1 (academic research; bulk data)' https://chroniclingamerica.loc.gov/data/ocr/${{ matrix.batch }}.tar.bz2 | SCAN_MODE=${{ inputs.mode }} python3 src/batch_process.py ${{ matrix.batch }} out 1320 ${{ inputs.lccn }} ${{ inputs.seqs }} || true
+          if [ "${{ inputs.mode }}" = "v7" ]; then python3 src/batch_confirm.py out || true; fi
       - uses: actions/upload-artifact@v4
         if: always()
         with:

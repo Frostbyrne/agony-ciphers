@@ -1,11 +1,12 @@
 """Pre-registered confirmation: a candidate is 'solved' iff a monoalphabetic key (solver; covers Caesar) applied to the
 text (forward or reversed) yields >=70% English words among tokens of length>=3, with >=3 distinct such words, and the
 same procedure on 20 letter-shuffled controls (word lengths kept) never reaches the criterion."""
-import subprocess,random,re,json,sys,os
+import subprocess,random,re,json,sys,os,tempfile
+CF=tempfile.mktemp(prefix='cf_',suffix='.txt')
 sys.path.insert(0,'src'); import detector as D
 def solve_mono(letters,seed=1,restarts=25,iters=200000):
-    open('/tmp/cf.txt','w').write(letters)
-    o=subprocess.run(['nice','-n19','/tmp/subsolve','data/quadgrams_en.f32','/tmp/cf.txt',str(restarts),str(iters),str(seed),'mono'],capture_output=True,text=True).stdout.split('\t')
+    open(CF,'w').write(letters)
+    o=subprocess.run(['nice','-n19',os.path.abspath('bin_subsolve'),'data/quadgrams_en.f32',CF,str(restarts),str(iters),str(seed),'mono'],capture_output=True,text=True).stdout.split('\t')
     key={}
     for kv in o[3].split():
         a,b=kv.split('='); key[a]=b

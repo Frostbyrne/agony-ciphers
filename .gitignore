@@ -3,3 +3,4 @@ data/meta/
 __pycache__/
 results/*.log
 data/pages/
+bin_*
