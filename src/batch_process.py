@@ -26,10 +26,8 @@ for m in tf:
     if time.time()-T0>BUDGET: break
     t=tf.extractfile(m).read().decode('utf-8','ignore'); stats['pages_scanned']+=1; stats['issues'].append(issue)
     if MODE=='personals':
-        for h in PS.scan(t):
-            ws=[re.sub('[^a-z]','',w.lower()) for w in h['text'].split()]; fz=C.fuzzy_rate([w for w in ws if len(w)>=3])[0]
-            if fz<=0.40:
-                h.update(fuzzy=round(fz,3),batch=name,lccn=lccn,issue=issue,seq=seq,path=m.name); cf.write(json.dumps(h)+'\n'); cf.flush()
+        for h in PS.scan_a2(t):
+            h.update(batch=name,lccn=lccn,issue=issue,seq=seq,path=m.name); cf.write(json.dumps(h)+'\n'); cf.flush()
         continue
     P71=dict(F.S.P,R_MIN=0.5)
     for ver,P in (('v7',F.S.P),('v7.1',P71)):

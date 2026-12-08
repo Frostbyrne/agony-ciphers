@@ -56,3 +56,17 @@ Candidates that fail any criterion are listed separately as "probable" or "rejec
 - **Criterion 2.** Unchanged. It uses the best word rate of *any* family on each control.
 
 The mono solver was also replaced: `bin_subsolve`, a hill-climber that failed on easy 52-letter texts, is now `bin_monosa`, using simulated annealing. Validation below uses the final battery.
+
+## Amendment A2 (2026-12-08): candidate generation for non-shift ciphers (before any unsolved ad was attacked)
+
+The v7 detector only finds Caesar and Atbash. For the other families, candidates come from `personals.scan_a2`, the union of two rules:
+- **Column rule:** ads inside a detected PERSONAL heading column, with fuzzy English rate ≤ 0.4.
+- **Block rule:** ad-sized blocks (6–120 tokens) where a non-English window covers ≥ 70% of tokens, with fuzzy rate ≤ 0.3.
+
+Both rules apply a token-cleanliness filter: at most 10% mixed-case tokens and at most 30% one-letter tokens. The filter rejects garbled OCR.
+
+**Disclosure.** These thresholds were chosen while checking the two known controls: the 1875-05-26 Caesar +1 ad (caught by the column rule) and the 1870-12-11 Caesar-7 ad (caught by the block rule). A2 affects only which ads reach the battery. Acceptance criteria 1–4 are unchanged.
+
+**Validation findings recorded before any attack:**
+- Playfair is not recoverable at personal-ad lengths. Synthetic recovery was 0/9 so far, and SA finds better-than-true wrong keys on 26 letters. Playfair results will therefore never be claimed.
+- General mono recovery is about 68% on 8–30 word ads.
