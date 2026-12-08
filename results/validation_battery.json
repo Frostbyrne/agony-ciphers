@@ -1,0 +1,1532 @@
+{
+ "summary": {
+  "clay:real": "28/30",
+  "synth:simple": "40/40",
+  "synth:mono": "27/40",
+  "synth:poly": "40/40",
+  "synth:playfair": "0/40"
+ },
+ "rows": [
+  {
+   "tag": "clay:421:caesar5",
+   "picked": "mono",
+   "acc": 0.898,
+   "ok": true,
+   "n_words": 49,
+   "pt": "xkikmkiojgv i wish to try if you can read this andam most anxious to hear t ha knd when you return and how longyou remai"
+  },
+  {
+   "tag": "clay:425:caesar5",
+   "picked": "poly",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 19,
+   "pt": "zy xzizmziojgv untib my heart is sick have i tried to frame an expbadation for you but cannot sil"
+  },
+  {
+   "tag": "clay:463:atbash",
+   "picked": "mono",
+   "acc": 0.983,
+   "ok": true,
+   "n_words": 115,
+   "pt": "urtfivh my darling your much crnsolld me preparing to follow my mothers loved remains let uz ever xllp in view blessed s"
+  },
+  {
+   "tag": "clay:469:atbash",
+   "picked": "mono",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 65,
+   "pt": "vmrsg mdl bool m y dearest a your long expected letter at last arrived ithink you were wrong imr promising your sister t"
+  },
+  {
+   "tag": "clay:471:caesar12",
+   "picked": "poly",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 21,
+   "pt": "x rs k ysbgwbuhcb that the bent of ezwery mans mind should bu follwed in his education and on his destination"
+  },
+  {
+   "tag": "clay:472:caesar12",
+   "picked": "poly",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 23,
+   "pt": "rustrictionc ysbgwbuhcb your cypher bs made out but such good maxims should be written in plain engligh that all might b"
+  },
+  {
+   "tag": "clay:474:atbash",
+   "picked": "mono",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 39,
+   "pt": "darlinga need isay how delighted iwas to receive your letter dear rembrance on my birthday ibeg you not to think iwrote "
+  },
+  {
+   "tag": "clay:476:caesar12",
+   "picked": "simple",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 19,
+   "pt": "b c shq the underagned has found out your cypher and this for your geidance a greek wb aobqvsghsf"
+  },
+  {
+   "tag": "clay:478:atbash",
+   "picked": "simple",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 12,
+   "pt": "zwrvf my dearest a our lasj cypher has been read so imust"
+  },
+  {
+   "tag": "clay:481:atbash",
+   "picked": "poly",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 34,
+   "pt": "a i amsuddenly called tolondrn pray write immediaaely direct your litter tr d n postoffice cavlndish stdet london i had "
+  },
+  {
+   "tag": "clay:485:caesar25",
+   "picked": "poly",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 24,
+   "pt": "e sneak recomme nfs the pos wouda letter be safe from such dishonesty this mypher is like the last suit ed to the s"
+  },
+  {
+   "tag": "clay:548:atbash",
+   "picked": "poly",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 20,
+   "pt": "lugvm h lxg pawnee call for a letter at post office oxford street to yvgz on the this month hviz"
+  },
+  {
+   "tag": "clay:551:atbash",
+   "picked": "poly",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 19,
+   "pt": "tolevh j o y thanks received safely all has been burnt lng ago in answer to the two questions"
+  },
+  {
+   "tag": "clay:1037:caesar3",
+   "picked": "simple",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 17,
+   "pt": "do you cot come or write for me such grief and adxi ery oh love love oxjxax"
+  },
+  {
+   "tag": "clay:1247:caesar11",
+   "picked": "simple",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 43,
+   "pt": "l l h on teusay x sent letter to byrne for you may x speak fully on all matters at the interview it may do good trust to"
+  },
+  {
+   "tag": "clay:1250:caesar11",
+   "picked": "poly",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 69,
+   "pt": "s of ooano to canterbury x think you has much bexxer stay at hnme ans mins your business l l h bpn l l h until your fath"
+  },
+  {
+   "tag": "clay:1387:caesar1",
+   "picked": "poly",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 16,
+   "pt": "dra rochfort reported dead i saw you yesterday moate vainly searched ten years ldz btkoz ldz"
+  },
+  {
+   "tag": "clay:1454:caesar1",
+   "picked": "simple",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 21,
+   "pt": "zr rgzld sn z b bone to fhrst joint taken out yesterday chloroform regimes alone prevented me fulfi lling my promise"
+  },
+  {
+   "tag": "clay:1650:caesar25",
+   "picked": "mono",
+   "acc": 0.722,
+   "ok": false,
+   "n_words": 36,
+   "pt": "ill do not like to leave yet how long notice woulf you want very kind thoughts pof any day after the twelth glaf to meet"
+  },
+  {
+   "tag": "clay:1651:caesar25",
+   "picked": "mono",
+   "acc": 0.722,
+   "ok": false,
+   "n_words": 36,
+   "pt": "ill do not like to leave yet how long notice woulf you want very kind thoughts pof any day after the twelth glaf to meet"
+  },
+  {
+   "tag": "clay:1660:caesar1",
+   "picked": "poly",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 26,
+   "pt": "bqnrr nmd got notes sorrx you were so ill hope quite well now long on journey very much better very kinb thougths feel l"
+  },
+  {
+   "tag": "clay:1670:caesar1",
+   "picked": "poly",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 31,
+   "pt": "hm szmbqdc qnrdmezqahf d v nmd bll notes received glad you are quite well atn good news from in tolerable good health ve"
+  },
+  {
+   "tag": "clay:1681:caesar1",
+   "picked": "simple",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 40,
+   "pt": "to heyr you yre quite well ygyin no sign of spring yet very kiud thoughts nmd got note shall be at the place named on th"
+  },
+  {
+   "tag": "clay:1697:caesar25",
+   "picked": "mono",
+   "acc": 0.965,
+   "ok": true,
+   "n_words": 86,
+   "pt": "hsffo pof would you like to meet now instead of time named i fear i shall not be able to do so then cannot remain in pla"
+  },
+  {
+   "tag": "clay:1701:caesar24",
+   "picked": "simple",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 27,
+   "pt": "ko qvllh nign kxtin umbrella dear fanny meet your distracted friend beneath the willow bythe lake row under the stars co"
+  },
+  {
+   "tag": "clay:1702:caesar25",
+   "picked": "simple",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 49,
+   "pt": "ahbxbkd pof will meet on mondzy next if you like let me know do not remain in place named meet where you like pof you sa"
+  },
+  {
+   "tag": "clay:1703:caesar25",
+   "picked": "simple",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 49,
+   "pt": "ahbxbkd pof will meet on mondzy next if you like let me know do not remain in place named meet where you like pof you sa"
+  },
+  {
+   "tag": "clay:1705:caesar1",
+   "picked": "poly",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 19,
+   "pt": "onkkzjx ozcchmfsnm fqddm umbrella dear fanny do write dont know what to make of your silence yourr bicyile zhwz"
+  },
+  {
+   "tag": "clay:1767:caesar2",
+   "picked": "simple",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 20,
+   "pt": "write everw thinw sacro gl the grave cannot advertise again send five pounds to defraw expenses and i wisl wait"
+  },
+  {
+   "tag": "clay:fanny466-753:reciprocal",
+   "picked": "mono",
+   "acc": 0.882,
+   "ok": true,
+   "n_words": 110,
+   "pt": "wil ie thgusand thanks ple sings darling kind fa ny your leter my sole consobation during voyage we are of never dgupt m"
+  },
+  {
+   "tag": "synth:simple:81",
+   "picked": "simple",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 18,
+   "pt": "took to drinking water only the reader will perceive that i am treating the subject rather from an"
+  },
+  {
+   "tag": "synth:simple:111",
+   "picked": "poly",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 28,
+   "pt": "a good foundation no neva marshes to be filled though you must every where build on piles of your own driving it is said"
+  },
+  {
+   "tag": "synth:simple:114",
+   "picked": "poly",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 25,
+   "pt": "of the first settlers of this town with whom he was contemporary tells us that they burrow themselves in the earth for t"
+  },
+  {
+   "tag": "synth:simple:89",
+   "picked": "simple",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 26,
+   "pt": "he so poor that clad in such a suit of his own earning there will not be found wise men to do him reverence when i"
+  },
+  {
+   "tag": "synth:simple:62",
+   "picked": "poly",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 14,
+   "pt": "moment to toe that line you will pardon some obscurities for there are more"
+  },
+  {
+   "tag": "synth:simple:90",
+   "picked": "simple",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 21,
+   "pt": "prospects of war and peace and whether the world was likely to hold together much longer i was let out through"
+  },
+  {
+   "tag": "synth:simple:67",
+   "picked": "poly",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 15,
+   "pt": "but lo men have become the tools of their tools the man who independently plucked"
+  },
+  {
+   "tag": "synth:simple:88",
+   "picked": "simple",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 21,
+   "pt": "me so nearly and finally i am inclined to answer her with equal mystery and without any more emphasis of the"
+  },
+  {
+   "tag": "synth:simple:49",
+   "picked": "poly",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 11,
+   "pt": "his life even in its details worthy of the contemplation of"
+  },
+  {
+   "tag": "synth:simple:103",
+   "picked": "simple",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 28,
+   "pt": "speeding his way like a fish for he had time and ability to visit the bottom of the pond in its deepest part it is said "
+  },
+  {
+   "tag": "synth:simple:114",
+   "picked": "mono",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 26,
+   "pt": "his looning perhaps the wildest sound that is ever heard here making the woods ring far and wide i concluded that he lau"
+  },
+  {
+   "tag": "synth:simple:39",
+   "picked": "simple",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 9,
+   "pt": "like memnon are the children of aurora and emit"
+  },
+  {
+   "tag": "synth:simple:94",
+   "picked": "mono",
+   "acc": 0.96,
+   "ok": true,
+   "n_words": 25,
+   "pt": "a thousand men were not to pay their tak bills this year that would not be a violent and bloody measure as it would be"
+  },
+  {
+   "tag": "synth:simple:73",
+   "picked": "mono",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 17,
+   "pt": "as i sailed i was never cast away nor distressed in any weather though i encountered some"
+  },
+  {
+   "tag": "synth:simple:104",
+   "picked": "mono",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 25,
+   "pt": "few sticks are slanted over him or under him and what colors are daubed upon his box it would signify somewhat if in any"
+  },
+  {
+   "tag": "synth:simple:69",
+   "picked": "mono",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 17,
+   "pt": "a few moments detect what kind of creature it is the young squat still and flat often"
+  },
+  {
+   "tag": "synth:simple:53",
+   "picked": "poly",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 13,
+   "pt": "the rafters and floor timbers on one side leaving the rest of the"
+  },
+  {
+   "tag": "synth:simple:121",
+   "picked": "mono",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 26,
+   "pt": "to them here the most indistinct and dubious tradition says that once a tavern stood the well the same which tempered th"
+  },
+  {
+   "tag": "synth:simple:79",
+   "picked": "simple",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 19,
+   "pt": "is to be neglected even in the rudest periods but let our houses first be lined with beauty where"
+  },
+  {
+   "tag": "synth:simple:131",
+   "picked": "simple",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 30,
+   "pt": "it is called it is not barbarous merely because the printing is skin deep and unalterable i cannot believe that our fact"
+  },
+  {
+   "tag": "synth:simple:36",
+   "picked": "poly",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 9,
+   "pt": "as great nuisances by the old forest law and"
+  },
+  {
+   "tag": "synth:simple:96",
+   "picked": "mono",
+   "acc": 0.913,
+   "ok": true,
+   "n_words": 23,
+   "pt": "away at them with their little pills as if it were an insect in the park till they were sufficiently reduced for their"
+  },
+  {
+   "tag": "synth:simple:79",
+   "picked": "mono",
+   "acc": 0.952,
+   "ok": true,
+   "n_words": 21,
+   "pt": "year s life tender and fresh as the youngest plant even he has entered into the boy of his lord why"
+  },
+  {
+   "tag": "synth:simple:94",
+   "picked": "mono",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 22,
+   "pt": "perhaps the wildest sound that is ever heard here making the woods ring far and wide i concluded that he laughed in"
+  },
+  {
+   "tag": "synth:simple:84",
+   "picked": "poly",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 19,
+   "pt": "angle of elevation they had when the oxen that wore them were careering over the pampas of the spanish"
+  },
+  {
+   "tag": "synth:simple:42",
+   "picked": "simple",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 13,
+   "pt": "of snow and then a foot of ice and open a window under"
+  },
+  {
+   "tag": "synth:simple:62",
+   "picked": "poly",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 15,
+   "pt": "village but have not been able to accomplish it and only death will set them"
+  },
+  {
+   "tag": "synth:simple:71",
+   "picked": "simple",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 17,
+   "pt": "does the hare in its extremity cries like a child i warn you mothers that my sympathies"
+  },
+  {
+   "tag": "synth:simple:65",
+   "picked": "poly",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 18,
+   "pt": "ruts and cradle holes were worn in the ice as on terra firma by the passage of the"
+  },
+  {
+   "tag": "synth:simple:90",
+   "picked": "simple",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 17,
+   "pt": "being hard dark and transparent and affords the best opportunity that ever offers for examining the bottom"
+  },
+  {
+   "tag": "synth:simple:45",
+   "picked": "mono",
+   "acc": 0.909,
+   "ok": true,
+   "n_words": 11,
+   "pt": "to carry it through it was sailing my dead reckoning to"
+  },
+  {
+   "tag": "synth:simple:58",
+   "picked": "poly",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 13,
+   "pt": "winged in its orbit even ice begins with delicate crystal leaves as if"
+  },
+  {
+   "tag": "synth:simple:42",
+   "picked": "simple",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 12,
+   "pt": "have drained and sold it for the mud at its bottom it"
+  },
+  {
+   "tag": "synth:simple:34",
+   "picked": "simple",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 9,
+   "pt": "waited long enough to milk a whole herd of"
+  },
+  {
+   "tag": "synth:simple:87",
+   "picked": "simple",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 25,
+   "pt": "i never learned which party was victorious nor the cause of the war but i felt for the rest of that day as if i"
+  },
+  {
+   "tag": "synth:simple:95",
+   "picked": "simple",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 18,
+   "pt": "are among the most simple and indigenous animal products ancient and venerable families known to antiquity as to"
+  },
+  {
+   "tag": "synth:simple:121",
+   "picked": "mono",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 27,
+   "pt": "the blue flag iris versicolor grows thinly in the pure water rising from the stony bottom all around the shore where it "
+  },
+  {
+   "tag": "synth:simple:98",
+   "picked": "poly",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 22,
+   "pt": "pursuits was a question which vexed me even more than it does now for unfortunately i am become somewhat callous i used"
+  },
+  {
+   "tag": "synth:simple:64",
+   "picked": "poly",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 16,
+   "pt": "man who used to frequent this pond nearly sixty years ago when it was dark with"
+  },
+  {
+   "tag": "synth:simple:107",
+   "picked": "simple",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 29,
+   "pt": "it was formerly almost solely a covering at night in the indian gazettes a wigwam was the symbol of a day s march and a "
+  },
+  {
+   "tag": "synth:mono:134",
+   "picked": "mono",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 30,
+   "pt": "sins with their wailing hymns or threnodies in the scenery of their transgressions they give me a new sense of the varie"
+  },
+  {
+   "tag": "synth:mono:88",
+   "picked": "mono",
+   "acc": 0.95,
+   "ok": true,
+   "n_words": 20,
+   "pt": "and he found himself blanning and contriving it against his will yet it concerned him very little it was no"
+  },
+  {
+   "tag": "synth:mono:114",
+   "picked": "mono",
+   "acc": 0.963,
+   "ok": true,
+   "n_words": 27,
+   "pt": "one plack the legions of these myrmidons covered all the hills and vales in my wood yard and the ground was already stre"
+  },
+  {
+   "tag": "synth:mono:112",
+   "picked": "mono",
+   "acc": 0.963,
+   "ok": true,
+   "n_words": 27,
+   "pt": "got so near home as asiatic russia she says that she felt the necessity of wearing other than a travelling press when sh"
+  },
+  {
+   "tag": "synth:mono:32",
+   "picked": "playfair",
+   "acc": 0.0,
+   "ok": false,
+   "n_words": 10,
+   "pt": "eitutesharenthedouthestimeansash"
+  },
+  {
+   "tag": "synth:mono:102",
+   "picked": "mono",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 28,
+   "pt": "we look which morally we can do to affect the quality of the day that is the highest of arts every man is tasked to make"
+  },
+  {
+   "tag": "synth:mono:56",
+   "picked": "mono",
+   "acc": 0.909,
+   "ok": true,
+   "n_words": 11,
+   "pt": "states with its youndark forever fluctuating so that even a german"
+  },
+  {
+   "tag": "synth:mono:86",
+   "picked": "mono",
+   "acc": 0.636,
+   "ok": false,
+   "n_words": 22,
+   "pt": "long right have besore a diffication though i gave ther no ranume and did not hoe ther all onse i hoed ther"
+  },
+  {
+   "tag": "synth:mono:60",
+   "picked": "mono",
+   "acc": 0.857,
+   "ok": true,
+   "n_words": 14,
+   "pt": "vesult of a slow combustion and disease and death tare place when this is"
+  },
+  {
+   "tag": "synth:mono:94",
+   "picked": "mono",
+   "acc": 0.773,
+   "ok": false,
+   "n_words": 22,
+   "pt": "sove serene work and see how his exhausted and decaughed meins expand with still boy and cless the new day feel the"
+  },
+  {
+   "tag": "synth:mono:96",
+   "picked": "mono",
+   "acc": 0.8,
+   "ok": true,
+   "n_words": 25,
+   "pt": "in the lungs in cold feather fe eat more in farm less the animal heat is the result ow a slof combustion and disease and"
+  },
+  {
+   "tag": "synth:mono:70",
+   "picked": "mono",
+   "acc": 0.85,
+   "ok": true,
+   "n_words": 20,
+   "pt": "passed it over the knom of the handle and drew it my a line along the mirch and so pulled"
+  },
+  {
+   "tag": "synth:mono:100",
+   "picked": "mono",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 24,
+   "pt": "it is an exposed place for they will nibble off the earliest tender leaves almost clean as they go and again when the yo"
+  },
+  {
+   "tag": "synth:mono:28",
+   "picked": "mono",
+   "acc": 0.0,
+   "ok": false,
+   "n_words": 9,
+   "pt": "s ne s s and wha lthers h eshinghous"
+  },
+  {
+   "tag": "synth:mono:41",
+   "picked": "mono",
+   "acc": 0.9,
+   "ok": true,
+   "n_words": 10,
+   "pt": "has just come from reading perhaps one of the lest"
+  },
+  {
+   "tag": "synth:mono:78",
+   "picked": "mono",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 16,
+   "pt": "vermin which infest them i am surprised when the herald blows his summons before some tremont"
+  },
+  {
+   "tag": "synth:mono:119",
+   "picked": "mono",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 30,
+   "pt": "to an ice platform and raised by grappling irons and block and tackle worked by horses on to a stack as surely as so man"
+  },
+  {
+   "tag": "synth:mono:39",
+   "picked": "mono",
+   "acc": 0.0,
+   "ok": false,
+   "n_words": 8,
+   "pt": "he nedthof thanisayin gfron grimo stt use insm"
+  },
+  {
+   "tag": "synth:mono:90",
+   "picked": "mono",
+   "acc": 0.95,
+   "ok": true,
+   "n_words": 20,
+   "pt": "watched the ducks cunningly tack and beer and hold the middle of the pond far from the sportsman tricks which"
+  },
+  {
+   "tag": "synth:mono:91",
+   "picked": "mono",
+   "acc": 0.792,
+   "ok": false,
+   "n_words": 24,
+   "pt": "reminded of poral of leohard s haws or birds feet of brains or lungs or bowels and exprements of all yinds it is a"
+  },
+  {
+   "tag": "synth:mono:85",
+   "picked": "mono",
+   "acc": 0.909,
+   "ok": true,
+   "n_words": 22,
+   "pt": "him or the old laws be expanded and interpreted in his facor in a more liberal sense and he will lice with"
+  },
+  {
+   "tag": "synth:mono:49",
+   "picked": "mono",
+   "acc": 0.7,
+   "ok": false,
+   "n_words": 10,
+   "pt": "seemed harger for ceing a singhe apartment and remote from"
+  },
+  {
+   "tag": "synth:mono:76",
+   "picked": "mono",
+   "acc": 0.941,
+   "ok": true,
+   "n_words": 17,
+   "pt": "to be in moderate circumstances most men allear never to have considered what a house is and"
+  },
+  {
+   "tag": "synth:mono:61",
+   "picked": "mono",
+   "acc": 0.867,
+   "ok": true,
+   "n_words": 15,
+   "pt": "pool before the farger s door in which his ducks swig hither the clean wild"
+  },
+  {
+   "tag": "synth:mono:75",
+   "picked": "mono",
+   "acc": 0.941,
+   "ok": true,
+   "n_words": 17,
+   "pt": "and they who can may read them the astronomers forever comment on and ouserve them they are"
+  },
+  {
+   "tag": "synth:mono:38",
+   "picked": "mono",
+   "acc": 0.375,
+   "ok": false,
+   "n_words": 8,
+   "pt": "homposition was pocked a little allof ou rell"
+  },
+  {
+   "tag": "synth:mono:132",
+   "picked": "mono",
+   "acc": 0.821,
+   "ok": true,
+   "n_words": 28,
+   "pt": "those who live corporants and ostriches can digest all sorts of this emen after the fullest dinner of peats and megetabl"
+  },
+  {
+   "tag": "synth:mono:67",
+   "picked": "mono",
+   "acc": 0.6,
+   "ok": false,
+   "n_words": 15,
+   "pt": "ro men have become the toors of theul toors the man who undependentry pricked the"
+  },
+  {
+   "tag": "synth:mono:47",
+   "picked": "mono",
+   "acc": 0.75,
+   "ok": false,
+   "n_words": 12,
+   "pt": "buckw as thought leaved the other mall out of the road and"
+  },
+  {
+   "tag": "synth:mono:36",
+   "picked": "mono",
+   "acc": 0.0,
+   "ok": false,
+   "n_words": 11,
+   "pt": "dil long h owas id ohe comisthe dand h ean dil"
+  },
+  {
+   "tag": "synth:mono:61",
+   "picked": "mono",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 17,
+   "pt": "ben not holy men there is a period in the history of the individual as of the"
+  },
+  {
+   "tag": "synth:mono:90",
+   "picked": "mono",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 23,
+   "pt": "quarrel with any man or nation i do not wish to split hairs to make fine distinctions or set myself up as better"
+  },
+  {
+   "tag": "synth:mono:60",
+   "picked": "mono",
+   "acc": 0.714,
+   "ok": false,
+   "n_words": 14,
+   "pt": "kof ren it is a sound adrifably suited to swarms and twilight woods which"
+  },
+  {
+   "tag": "synth:mono:119",
+   "picked": "mono",
+   "acc": 0.967,
+   "ok": true,
+   "n_words": 30,
+   "pt": "first to squeeve their old notions out of them so that they would not soon get upon their legs again and then there woul"
+  },
+  {
+   "tag": "synth:mono:83",
+   "picked": "mono",
+   "acc": 0.938,
+   "ok": true,
+   "n_words": 16,
+   "pt": "chadman sings the false society of men for earthly greatness all heavenly comforts rarefies to air"
+  },
+  {
+   "tag": "synth:mono:50",
+   "picked": "mono",
+   "acc": 0.6,
+   "ok": false,
+   "n_words": 15,
+   "pt": "to urs one newemmays of the morl i like in the andle of a leaven"
+  },
+  {
+   "tag": "synth:mono:138",
+   "picked": "mono",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 27,
+   "pt": "laws alone swamp our small staff please check the project gutenberg web pages for current donation methods and addresses"
+  },
+  {
+   "tag": "synth:mono:116",
+   "picked": "mono",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 27,
+   "pt": "hundred are sure to fail is equally true of the farmers with regard to the merchants however one of them says pertinentl"
+  },
+  {
+   "tag": "synth:mono:88",
+   "picked": "mono",
+   "acc": 0.905,
+   "ok": true,
+   "n_words": 21,
+   "pt": "would be made perhaps they are the nests of the whicin these lend a pleasing mystery to the bottom the shore"
+  },
+  {
+   "tag": "synth:mono:80",
+   "picked": "mono",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 20,
+   "pt": "must be born again in order to speak the crowds of men who merely spoke the greek and latin tongues"
+  },
+  {
+   "tag": "synth:poly:89",
+   "picked": "poly",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 24,
+   "pt": "society which i have not joined this i gave to the town clerk and he has it the state having thus learned that i"
+  },
+  {
+   "tag": "synth:poly:153",
+   "picked": "poly",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 29,
+   "pt": "penance are hardly more incredible and astonishing than the scenes which i daily witness the twelve labors of hercules w"
+  },
+  {
+   "tag": "synth:poly:121",
+   "picked": "poly",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 30,
+   "pt": "some of that awe which the old romans did when they came to thin or let in the light to a consecrated grove lucum conluc"
+  },
+  {
+   "tag": "synth:poly:54",
+   "picked": "poly",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 12,
+   "pt": "and regard as successful is but one kind why should we exaggerate"
+  },
+  {
+   "tag": "synth:poly:170",
+   "picked": "poly",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 28,
+   "pt": "information about the project gutenberg literary archive foundation the project gutenberg literary archive foundation is"
+  },
+  {
+   "tag": "synth:poly:146",
+   "picked": "poly",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 29,
+   "pt": "like virtues there was a certain positive originality however slight to be detected in him and i occasionally observed t"
+  },
+  {
+   "tag": "synth:poly:59",
+   "picked": "poly",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 14,
+   "pt": "than which none has been poorer in outward riches none so rich in inward"
+  },
+  {
+   "tag": "synth:poly:127",
+   "picked": "poly",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 29,
+   "pt": "live this mean moiling life when a glorious existence is possible for you those same stars twinkle over other fields tha"
+  },
+  {
+   "tag": "synth:poly:106",
+   "picked": "poly",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 28,
+   "pt": "those who seem for a long while not to have any if you inquire more narrowly you will find have some stored in somebody "
+  },
+  {
+   "tag": "synth:poly:72",
+   "picked": "poly",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 17,
+   "pt": "about gracefulness and never hesitated at a gap in a fence i was even accustomed to make"
+  },
+  {
+   "tag": "synth:poly:101",
+   "picked": "poly",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 26,
+   "pt": "them and secondly from them to themselves but if i put my head deliberately into the fire there is no appeal to fire or "
+  },
+  {
+   "tag": "synth:poly:77",
+   "picked": "poly",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 19,
+   "pt": "long about the wall to find the well sweep which his father had cut and mounted feeling for the"
+  },
+  {
+   "tag": "synth:poly:61",
+   "picked": "poly",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 14,
+   "pt": "for them to resume their natural position while from the twist of the neck"
+  },
+  {
+   "tag": "synth:poly:126",
+   "picked": "poly",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 26,
+   "pt": "present demand and without the possibility on your side of appeal to any other millions why expose yourself to this over"
+  },
+  {
+   "tag": "synth:poly:26",
+   "picked": "poly",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 8,
+   "pt": "other day close by a hat and coat"
+  },
+  {
+   "tag": "synth:poly:119",
+   "picked": "poly",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 27,
+   "pt": "without and some higher motive for living satisfied said he some men are satisfied with one thing and some with another "
+  },
+  {
+   "tag": "synth:poly:58",
+   "picked": "poly",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 13,
+   "pt": "of linen woven and stretched of grass and straw of boards and shingles"
+  },
+  {
+   "tag": "synth:poly:58",
+   "picked": "poly",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 14,
+   "pt": "book and see some tall pine hewn on far northern hills which has winged"
+  },
+  {
+   "tag": "synth:poly:56",
+   "picked": "poly",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 9,
+   "pt": "complete discomfiture received the whole contents in his ruffled"
+  },
+  {
+   "tag": "synth:poly:65",
+   "picked": "poly",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 15,
+   "pt": "says that the price of wood for fuel in new york and philadelphia nearly equals"
+  },
+  {
+   "tag": "synth:poly:70",
+   "picked": "poly",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 14,
+   "pt": "say it without boasting faithfully minding my business till it became more and more"
+  },
+  {
+   "tag": "synth:poly:43",
+   "picked": "poly",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 12,
+   "pt": "bark and are now merely copied from time to time on to"
+  },
+  {
+   "tag": "synth:poly:69",
+   "picked": "poly",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 18,
+   "pt": "much it concerns a man forsooth how a few sticks are slanted over him or under him and"
+  },
+  {
+   "tag": "synth:poly:82",
+   "picked": "poly",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 17,
+   "pt": "had never received its first hoeing owing to those terrible shaking fits though it was now harvest"
+  },
+  {
+   "tag": "synth:poly:129",
+   "picked": "poly",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 29,
+   "pt": "when he met him sauntering through the village in his small close fitting cap and whistling to himself he reminded him o"
+  },
+  {
+   "tag": "synth:poly:120",
+   "picked": "poly",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 27,
+   "pt": "on whose farm nothing grows free whose fields bear no crops whose meadows no flowers whose trees no fruits but dollars w"
+  },
+  {
+   "tag": "synth:poly:85",
+   "picked": "poly",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 22,
+   "pt": "if i have unjustly wrested a plank from a drowning man i must restore it to him though i drown myself this"
+  },
+  {
+   "tag": "synth:poly:48",
+   "picked": "poly",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 11,
+   "pt": "and stretched of grass and straw of boards and shingles of"
+  },
+  {
+   "tag": "synth:poly:42",
+   "picked": "poly",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 10,
+   "pt": "purity men love is like the mists which envelop the"
+  },
+  {
+   "tag": "synth:poly:110",
+   "picked": "poly",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 28,
+   "pt": "day for laborers on this very road well i start now on foot and get there before night i have travelled at that rate by "
+  },
+  {
+   "tag": "synth:poly:108",
+   "picked": "poly",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 24,
+   "pt": "goes off here with clat annually as if all the joints of the agricultural machine were suent the farmer is endeavoring t"
+  },
+  {
+   "tag": "synth:poly:107",
+   "picked": "poly",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 20,
+   "pt": "broom mat making corn parching linen spinning and pottery business have thrived here making the wilderness to blossom li"
+  },
+  {
+   "tag": "synth:poly:49",
+   "picked": "poly",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 12,
+   "pt": "time we alienate out love of industry from doing it honor we"
+  },
+  {
+   "tag": "synth:poly:53",
+   "picked": "poly",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 15,
+   "pt": "such as fitted him he was at first bare and out of doors but though"
+  },
+  {
+   "tag": "synth:poly:93",
+   "picked": "poly",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 22,
+   "pt": "world over whether the building be an egyptian temple or the united states bank it costs more than it comes to the"
+  },
+  {
+   "tag": "synth:poly:48",
+   "picked": "poly",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 16,
+   "pt": "th in about the st and in about the th of december in the th of"
+  },
+  {
+   "tag": "synth:poly:79",
+   "picked": "poly",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 20,
+   "pt": "could never tell from inspecting such a load whether it belonged to a so called rich man or a poor"
+  },
+  {
+   "tag": "synth:poly:69",
+   "picked": "poly",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 16,
+   "pt": "that the tortoise got his spotted shell or the shellfish its mother o pearl tints by"
+  },
+  {
+   "tag": "synth:poly:136",
+   "picked": "poly",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 30,
+   "pt": "i sometimes say to myself when many millions of men without heat without ill will without personal feeling of any kind d"
+  },
+  {
+   "tag": "synth:poly:126",
+   "picked": "poly",
+   "acc": 1.0,
+   "ok": true,
+   "n_words": 28,
+   "pt": "a prison the proper place today the only place which massachusetts has provided for her freer and less desponding spirit"
+  },
+  {
+   "tag": "synth:playfair:66",
+   "picked": "playfair",
+   "acc": 0.106,
+   "ok": false,
+   "n_words": 1,
+   "pt": "auelintasmaveganbylegyoualhemnsarnhasthedmevisanditingcroamoretlan"
+  },
+  {
+   "tag": "synth:playfair:32",
+   "picked": "playfair",
+   "acc": 0.062,
+   "ok": false,
+   "n_words": 1,
+   "pt": "fintherorstoorelywithouldhidemem"
+  },
+  {
+   "tag": "synth:playfair:28",
+   "picked": "playfair",
+   "acc": 0.0,
+   "ok": false,
+   "n_words": 1,
+   "pt": "rperhantandthevenameseasiner"
+  },
+  {
+   "tag": "synth:playfair:90",
+   "picked": "playfair",
+   "acc": 0.456,
+   "ok": false,
+   "n_words": 1,
+   "pt": "gcghinbentsmyporatpewhouleoffetaxinikliptodoasiorsoulewedorechfelinlbnadesbyonsuastkeressm"
+  },
+  {
+   "tag": "synth:playfair:86",
+   "picked": "playfair",
+   "acc": 0.012,
+   "ok": false,
+   "n_words": 1,
+   "pt": "htabencemtweilleisollysoinletsnarthtokevwudormishnortlydgathostcckmuseheseckoforwerble"
+  },
+  {
+   "tag": "synth:playfair:40",
+   "picked": "mono",
+   "acc": 0.0,
+   "ok": false,
+   "n_words": 1,
+   "pt": "fthefounbutpagedalsemoveryplackshewinduj"
+  },
+  {
+   "tag": "synth:playfair:92",
+   "picked": "playfair",
+   "acc": 0.076,
+   "ok": false,
+   "n_words": 1,
+   "pt": "omtetatsyoumetigyouragsoseahangeesmovighehetnohmakeadoanadogampsahangeesmoisychmaknesondsbib"
+  },
+  {
+   "tag": "synth:playfair:38",
+   "picked": "playfair",
+   "acc": 0.026,
+   "ok": false,
+   "n_words": 1,
+   "pt": "astonesastoniwardbecalltinnseinghalfwo"
+  },
+  {
+   "tag": "synth:playfair:74",
+   "picked": "mono",
+   "acc": 0.0,
+   "ok": false,
+   "n_words": 1,
+   "pt": "tiftsaidwheancealeturbleutinlyfeitledonbeaniorycomridthfluteheemgoallsallp"
+  },
+  {
+   "tag": "synth:playfair:122",
+   "picked": "mono",
+   "acc": 0.0,
+   "ok": false,
+   "n_words": 1,
+   "pt": "telesoisofenshetowelshorteadgrharanquizeormrlicmagupotiesmeranofusenowfoutynondgoevebeoeonardildkiciseysushtothalegparsh"
+  },
+  {
+   "tag": "synth:playfair:80",
+   "picked": "playfair",
+   "acc": 0.25,
+   "ok": false,
+   "n_words": 1,
+   "pt": "glashoteetoahivenherhoglendinsusnarauteledwontatbarcotmenayerigmeomindunfoldteto"
+  },
+  {
+   "tag": "synth:playfair:98",
+   "picked": "playfair",
+   "acc": 0.071,
+   "ok": false,
+   "n_words": 1,
+   "pt": "wdwewcofbotdorcurtitaddonysibanesastrughyounstgbutnoteekpepardeopwatzsstruisitadeatorgeasikikelfwh"
+  },
+  {
+   "tag": "synth:playfair:96",
+   "picked": "playfair",
+   "acc": 0.115,
+   "ok": false,
+   "n_words": 1,
+   "pt": "liadloungoristeofsutomsglestgoreptongdoislebialesuceyfadohilloylipwfishepanylevareisfrayerisileb"
+  },
+  {
+   "tag": "synth:playfair:66",
+   "picked": "playfair",
+   "acc": 0.273,
+   "ok": false,
+   "n_words": 1,
+   "pt": "otkeavoidtryowhenemaneborksteronurethemirlishaanasthuntindotentark"
+  },
+  {
+   "tag": "synth:playfair:62",
+   "picked": "mono",
+   "acc": 0.0,
+   "ok": false,
+   "n_words": 1,
+   "pt": "amportandthehefortwharannycosideraltrycondnavoishmedyouhavedam"
+  },
+  {
+   "tag": "synth:playfair:150",
+   "picked": "playfair",
+   "acc": 0.013,
+   "ok": false,
+   "n_words": 1,
+   "pt": "hsmyanctarotlgarsmaltwhitdifinartersinsmalphswasocandntylotdifinarteampaipsostantentiamyanocannsaichdeyhishiopashsudeual"
+  },
+  {
+   "tag": "synth:playfair:120",
+   "picked": "mono",
+   "acc": 0.0,
+   "ok": false,
+   "n_words": 1,
+   "pt": "mhjoevisicpdelldaftfpidparlcopulonatmybigcayformsresworblarediefmrheboasunovntomwhyeyridonattkdifeomonioacksheboulgewhok"
+  },
+  {
+   "tag": "synth:playfair:66",
+   "picked": "mono",
+   "acc": 0.0,
+   "ok": false,
+   "n_words": 1,
+   "pt": "yofcessakeamptermyverablynotvethracticounteswedknigsyartutthhelshj"
+  },
+  {
+   "tag": "synth:playfair:50",
+   "picked": "mono",
+   "acc": 0.0,
+   "ok": false,
+   "n_words": 1,
+   "pt": "nealfbuthereherangladmrssounityiveneesyourconswhom"
+  },
+  {
+   "tag": "synth:playfair:84",
+   "picked": "mono",
+   "acc": 0.0,
+   "ok": false,
+   "n_words": 1,
+   "pt": "ussirindmefeonsidbermydiamneysthmenditasreetoapublmwityningcoundbangfortsfrandnrkihn"
+  },
+  {
+   "tag": "synth:playfair:68",
+   "picked": "mono",
+   "acc": 0.0,
+   "ok": false,
+   "n_words": 1,
+   "pt": "fmonanbodywitetheatehsandomignhayselsaredesoherpacknestmrsgiltumtoon"
+  },
+  {
+   "tag": "synth:playfair:152",
+   "picked": "mono",
+   "acc": 0.0,
+   "ok": false,
+   "n_words": 1,
+   "pt": "weptiskxovxteiclyavemymandelsorsdareasthydheenofaddingsohadjxpidennowjilarthheialitknrkchbisuckceborissbyvotfrompreanjwe"
+  },
+  {
+   "tag": "synth:playfair:156",
+   "picked": "playfair",
+   "acc": 0.109,
+   "ok": false,
+   "n_words": 1,
+   "pt": "liblikeritunnmarrilioumaiseltznyalarcelinounsynzullirphechinedshaostlebutruootantmsilkisotanutteenfeahodedesuemhpurtcoul"
+  },
+  {
+   "tag": "synth:playfair:118",
+   "picked": "playfair",
+   "acc": 0.068,
+   "ok": false,
+   "n_words": 1,
+   "pt": "adimeheddiecehorestlvesoinerpredorsoglocclmqunusrcuttydasaelrtcnderiedagoanadebymatferysadpadsquobysaidhawteethoishehp"
+  },
+  {
+   "tag": "synth:playfair:108",
+   "picked": "playfair",
+   "acc": 0.019,
+   "ok": false,
+   "n_words": 1,
+   "pt": "umedcrapittanageprohlmiamnmroabhespenlilailyyoorsratscapetunmelslasageharesthesakclowydutaslemsasyhaseomcisc"
+  },
+  {
+   "tag": "synth:playfair:94",
+   "picked": "playfair",
+   "acc": 0.149,
+   "ok": false,
+   "n_words": 1,
+   "pt": "tutflholetiageuedtheryangeseislibeacoredselonedwangeiftinonhismyherisaclnhtonevateseitovatenix"
+  },
+  {
+   "tag": "synth:playfair:66",
+   "picked": "playfair",
+   "acc": 0.091,
+   "ok": false,
+   "n_words": 1,
+   "pt": "mshisretobitenthwithoitsesayispggetperdencedthbouteanfideartchercu"
+  },
+  {
+   "tag": "synth:playfair:38",
+   "picked": "mono",
+   "acc": 0.0,
+   "ok": false,
+   "n_words": 1,
+   "pt": "upalltyofuswerecomewheragairinstandbcb"
+  },
+  {
+   "tag": "synth:playfair:50",
+   "picked": "playfair",
+   "acc": 0.28,
+   "ok": false,
+   "n_words": 1,
+   "pt": "televidremptopedaperandereaboladethoutherthecensce"
+  },
+  {
+   "tag": "synth:playfair:102",
+   "picked": "playfair",
+   "acc": 0.167,
+   "ok": false,
+   "n_words": 1,
+   "pt": "tsopantivenyextllspewcastoneptowhisoteowessfreegantovismousendfroativrahhkonaboganialkwaysdeteranwtwkb"
+  },
+  {
+   "tag": "synth:playfair:74",
+   "picked": "mono",
+   "acc": 0.0,
+   "ok": false,
+   "n_words": 1,
+   "pt": "bywelddrisorgedyinbykneaveswaccusmanaycomimphysitsthesstorcedwiambaskundid"
+  },
+  {
+   "tag": "synth:playfair:102",
+   "picked": "mono",
+   "acc": 0.0,
+   "ok": false,
+   "n_words": 1,
+   "pt": "pmkewiamebutwediveinhefaidwashlypountoaltssbigwardhsoskyeverfapotothlockmadavarecksmandjvarsraoldithvy"
+  },
+  {
+   "tag": "synth:playfair:68",
+   "picked": "playfair",
+   "acc": 0.147,
+   "ok": false,
+   "n_words": 1,
+   "pt": "cmrsorebadoninstillheforiorhasakingsdonbetruecloaderofortponmrhanine"
+  },
+  {
+   "tag": "synth:playfair:100",
+   "picked": "playfair",
+   "acc": 0.04,
+   "ok": false,
+   "n_words": 1,
+   "pt": "mntooyearyagheystohultosonawoulylurneiesvenimfoysobeiacororycenlayerbineatelialwildrussafdievefisaat"
+  },
+  {
+   "tag": "synth:playfair:52",
+   "picked": "playfair",
+   "acc": 0.115,
+   "ok": false,
+   "n_words": 1,
+   "pt": "nterecoulthepintsdorodlasbesederhusenterevehathemefr"
+  },
+  {
+   "tag": "synth:playfair:102",
+   "picked": "mono",
+   "acc": 0.0,
+   "ok": false,
+   "n_words": 1,
+   "pt": "lfgmarmrsteusupentsleypeakmycopeeibrawawfortherefividstwharecofmodugousergillmargepentbeisieculdkniesp"
+  },
+  {
+   "tag": "synth:playfair:64",
+   "picked": "mono",
+   "acc": 0.0,
+   "ok": false,
+   "n_words": 1,
+   "pt": "nieldisyabulintoftotectsbywhorrowoullsmebedtinghohadereselrechdr"
+  },
+  {
+   "tag": "synth:playfair:80",
+   "picked": "playfair",
+   "acc": 0.7,
+   "ok": false,
+   "n_words": 1,
+   "pt": "inchcptherewasardyilegerdundedthisontercityrhishanmydefrenedancymaropieditinhisw"
+  },
+  {
+   "tag": "synth:playfair:72",
+   "picked": "mono",
+   "acc": 0.0,
+   "ok": false,
+   "n_words": 1,
+   "pt": "uythmustplydidtwnesdingthavasteveheforbedtorseehestomidinewondildsburnps"
+  },
+  {
+   "tag": "synth:playfair:74",
+   "picked": "mono",
+   "acc": 0.0,
+   "ok": false,
+   "n_words": 1,
+   "pt": "ieifurintordwaystotrigangfrepoponagechblithniedwhaprinemuldermymuslylovdsp"
+  }
+ ],
+ "seconds": 1089.1720759868622
+}

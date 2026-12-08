@@ -1,0 +1,12 @@
+{
+ "family": "simple",
+ "key": "caesar19",
+ "dir": "fwd",
+ "plaintext": "minqie mbqt me movdai shme wt threq nkt leave ward when t",
+ "score": -6.1959,
+ "word_rate": 0.333,
+ "ctrl_family_max_score": -6.701,
+ "ctrl_max_word_rate": 0.333,
+ "criterion1": true,
+ "criterion2": false
+}

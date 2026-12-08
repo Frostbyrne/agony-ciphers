@@ -33,3 +33,21 @@ The 1875-05-26 positive control is not on these pages: its batch has not been sc
 - From 1871 on, loc.gov search returned HTTP 503 even with queries 45 s apart.
 - `/batches/<name>.json` returns HTTP 403, and the per-page `ocr.txt` endpoint refuses requests.
 - We stopped at each refusal, as LoC asks. Herald coverage after 1875 is therefore pending until access allows.
+
+## Evaluation under FIRST_DECRYPTIONS_PREREG.md (2026-12-08)
+
+Input: the OCR ciphertext `TPUXPL TIXA TL TVCKHP ZOTL DA aoylx ura slhcl dhyk dolu A`.
+- "P. M." is plain text and is left out.
+- `TI.XA` is joined into one token.
+- The digit-damaged token `W8HJL` is dropped.
+
+Results (`results/verify_1870-12-11.json`):
+
+| Criterion | Result | Detail |
+|---|---|---|
+| 1 | **Pass** | Caesar score −6.196 per letter, against −6.701 for the best of 20 shuffled controls |
+| 2 | **Fail** | Exact English-word rate 0.333; the threshold is 0.6 |
+
+The failure comes from OCR damage. Correcting the ciphertext with help from the decryption would be circular, and the page image was not available.
+
+**Status: PROBABLE, not verified.** It is not listed as a verified first decryption.
