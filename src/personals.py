@@ -23,15 +23,18 @@ def flag(ad):
             cur=[]
         else: cur.append((raw,w))
     if len(cur)>len(best): best=cur
-    # allow short English-looking runs inside (ciphers produce chance words): merge by rate over window
+    # windows [i,j): >=6 tokens, <=80 tokens, >=5 big tokens, English rate <=0.30, >=30 letters; pick longest (first on ties)
     ws=[w for _,w in ts]; n=len(ws); bestw=None
+    cb=[0];ce=[0];cl=[0]
+    for w in ws:
+        b=len(w)>=3; cb.append(cb[-1]+b); ce.append(ce[-1]+(b and w in EN)); cl.append(cl[-1]+len(w))
     for i in range(n):
-        for j in range(i+6,min(n,i+80)+1):
-            big=[w for w in ws[i:j] if len(w)>=3]
-            if len(big)<5: continue
-            r=sum(w in EN for w in big)/len(big)
-            L=sum(len(w) for w in ws[i:j])
-            if r<=0.30 and L>=30 and (bestw is None or j-i>bestw[1]-bestw[0]): bestw=(i,j,r)
+        for j in range(min(n,i+80),i+5,-1):
+            if bestw is not None and j-i<=bestw[1]-bestw[0]: break
+            nb=cb[j]-cb[i]
+            if nb<5: continue
+            r=(ce[j]-ce[i])/nb
+            if r<=0.30 and cl[j]-cl[i]>=30: bestw=(i,j,r); break
     if not bestw: return None
     i,j,r=bestw; return dict(text=' '.join(raw for raw,_ in ts[i:j]),rate=round(r,3),n_tokens=j-i)
 def scan(text):
