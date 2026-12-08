@@ -70,3 +70,21 @@ Both rules apply a token-cleanliness filter: at most 10% mixed-case tokens and a
 **Validation findings recorded before any attack:**
 - Playfair is not recoverable at personal-ad lengths. Synthetic recovery was 0/9 so far, and SA finds better-than-true wrong keys on 26 letters. Playfair results will therefore never be claimed.
 - General mono recovery is about 68% on 8–30 word ads.
+
+## Appendix B (2026-12-08): two small open items from the Schmeh lists (pre-registered before running)
+
+**B1. Woodcock telegram (16 Oct 1916).**
+- **Ciphertext** (Schmeh's transcription, Cipherbrain 2019-03-19): `CWFZF VEXPX FCWGY PNYBW LWREF WDLYW ACLZO PVWDH`.
+- **Variant:** group 3 ending in V instead of Y (reader Thomas).
+- **Attack:** keyword Playfair (`src/playfair_keyword.py`). Each keyword from the union of our 35k English list and cracklib-small is tried with row-wise and column-wise fill.
+- **Claim condition:** a reading is claimed only if
+  - its quadgram score beats the best keyword decryption of every one of 20 shuffled ciphertexts by ≥ 0.15 per letter, **and**
+  - it is readable English that segments into words.
+
+  A null result is reported as "no dictionary-keyword Playfair reading".
+
+**B2. OSS China message (WWII).**
+- **Ciphertext:** reader Matthew Brown's transcription (Cipherbrain 2022-10-19), 180 letters.
+- **Attack:** battery family `poly` (Vigenère, Beaufort and Porta, periods 2–8) and `mono`.
+- **Claim condition:** the same criteria 1–2 as for the ads.
+- **Expectation:** a negative result, consistent with a one-time pad (IC 0.041).
