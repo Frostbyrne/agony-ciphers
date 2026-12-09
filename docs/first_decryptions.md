@@ -57,10 +57,14 @@ We have not found the 1870 ad in the catalogues we checked. Those catalogues cov
 
 ## Herald, all pages, simple-key route (v7.1 shift-scan, 10 bulk batches, 1844–1879)
 
-**Coverage.** 64,860 pages were scanned. Five batches hit the 22-minute job budget before finishing (`results/herald_allpages/*/stats.json` lists the date ranges reached), so coverage of 1844–1879 is incomplete.
+**Coverage: complete.** All pages of the 10 bulk batches, 74,263 Herald pages from 1844 to 1879, were scanned.
+
+The first pass reached 64,860 pages; five batches hit the job budget. Those five were re-run in halves (`results/herald_shards/`), and the two halves that ran short again were re-run in quarters (`results/herald_q/`). Every shard finished.
+
+The re-runs added 1 new hit, which fails criterion 2.
 
 **Result.**
-- 43 shift hits.
+- 44 distinct shift hits in all.
 - The quick check marked 9 "solved", but 8 of those were plain English OCR that passed via the identity key. Amendment A5 now excludes identity readings.
 - Under strict verification (30 controls, repetition filter, A5): **0 verified**.
 - Both real ciphers present (1870-12-11 and 1875-05-26) were detected and remain *probable*, failing criterion 2 only because of OCR damage.
