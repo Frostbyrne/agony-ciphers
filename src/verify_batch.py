@@ -11,6 +11,8 @@ def one(c):
     p=pick(real); fam=p['family']
     rec=dict(c,family=fam,key=p['key'],plaintext=' '.join(p['words']),score=round(p['score'],4),word_rate=round(p['word_rate'],3),distinct=p['distinct'])
     if p['word_rate']<0.6 or p['distinct']<3: return dict(rec,stage='real<0.6',passed=False)
+    cw=[w.lower() for w in B.words_of(c['text'])]
+    if sum(a==b for a,b in zip(cw,p['words']))>=0.5*len(cw): return dict(rec,stage='identity(plaintext)',passed=False)
     if B.ttr(c['text'])<0.5: return dict(rec,stage='repetitive(ttr<0.5)',passed=False)
     fam_max=-99; any_rate=0
     for i in range(30):

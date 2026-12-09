@@ -106,3 +106,11 @@ The only candidate to pass all 20 controls (Herald 1874-10-16, p. 10) was a ship
 - **(b) Ten extra controls.** These preserve repetition: letters are shuffled across distinct word types, so repeated words stay repeated. A claim must beat all 30 controls (20 + 10) on criteria 1–2.
 
 This only makes acceptance harder. The 1874 item is recorded as a false positive.
+
+## Amendment A5 (2026-12-09): identity readings excluded (conservative change)
+
+The simple family includes shift 0, and the mono solver can approximate the identity key. So text that is already English (OCR'd plain text) could "verify".
+
+**Change.** A candidate is now rejected if at least half its decrypted words equal the ciphertext words as printed.
+
+This only makes acceptance harder. It was found in quick confirmation output, where 8 of 9 "solved" Herald hits were plain OCR text.

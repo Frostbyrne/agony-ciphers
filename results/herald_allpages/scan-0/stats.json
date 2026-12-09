@@ -1,0 +1,23 @@
+{
+ "shard": "0/1",
+ "batch": "dlc_goldenglow_ver01",
+ "lccn": "sn83030313",
+ "seqs": "any",
+ "pages_seen": 6975,
+ "pages_scanned": 6974,
+ "completed": false,
+ "detector": "v7 shiftscan (frozen) + v7.1 (R_MIN 0.5, tuned on 1875 control)",
+ "sample_names": [
+  "sn83030313/1863/04/01/ed-1/seq-1/ocr.txt",
+  "sn83030313/1863/04/01/ed-1/seq-2/ocr.txt",
+  "sn83030313/1863/04/01/ed-1/seq-3/ocr.txt",
+  "sn83030313/1863/04/01/ed-1/seq-4/ocr.txt",
+  "sn83030313/1863/04/01/ed-1/seq-5/ocr.txt"
+ ],
+ "seconds": 1320.0808675289154,
+ "n_issues": 657,
+ "date_range": [
+  "1863-04-01",
+  "1872-03-09"
+ ]
+}
