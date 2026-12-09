@@ -16,7 +16,9 @@ Pre-registration: [`FIRST_DECRYPTIONS_PREREG.md`](../FIRST_DECRYPTIONS_PREREG.md
 |---|---|---|---|---|
 | *New York Herald*, 11 Dec 1870, p. 1, PERSONAL column ([LCCN sn83030313](https://chroniclingamerica.loc.gov/lccn/sn83030313/1870-12-11/ed-1/seq-1/)) | `TPUXPL.-TI.XA TL TVCKHP ZOTL W8HJL DA aoylx P. M. ura slhcl dhyk, dolu. A.` | Caesar, shift 7 | MINNIE.—MEET ME MONDAY SAME PLACE AT THREE P.M. IF NOT, LEAVE WORD WHEN. T. | Criterion 1 passes. Criterion 2 fails (exact English rate 0.33) because of OCR damage, and the page image was not accessible. |
 
-We have not found this ad in the catalogues we checked. Those catalogues cover the *Times* and *Figaro*, not the *Herald*.
+| *New York Herald*, 26 May 1875, p. 1, PERSONAL column | `UCF KPOFT BSF OPtJ JO ZPV xpvme tffnf botxfs ulspvhl …` | Caesar, shift 1 | "… the [?] are now in you would seem answer through …" (partial) | Already known; it was our first positive control. The all-page scan found it again independently. Criterion 2 fails (0.50) because of OCR damage. |
+
+We have not found the 1870 ad in the catalogues we checked. Those catalogues cover the *Times* and *Figaro*, not the *Herald*.
 
 ## Search and funnel (Herald, every page of 5 Chronicling America bulk batches)
 
@@ -52,6 +54,16 @@ We have not found this ad in the catalogues we checked. Those catalogues cover t
 | Synthetic Vigenère, period 2–8 | 40/40 |
 | Synthetic general monoalphabetic | 27/40 |
 | Synthetic Playfair | 0/40, so Playfair is never claimed |
+
+## Herald, all pages, simple-key route (v7.1 shift-scan, 10 bulk batches, 1844–1879)
+
+**Coverage.** 64,860 pages were scanned. Five batches hit the 22-minute job budget before finishing (`results/herald_allpages/*/stats.json` lists the date ranges reached), so coverage of 1844–1879 is incomplete.
+
+**Result.**
+- 43 shift hits.
+- The quick check marked 9 "solved", but 8 of those were plain English OCR that passed via the identity key. Amendment A5 now excludes identity readings.
+- Under strict verification (30 controls, repetition filter, A5): **0 verified**.
+- Both real ciphers present (1870-12-11 and 1875-05-26) were detected and remain *probable*, failing criterion 2 only because of OCR damage.
 
 ## Papers Past (New Zealand) via the DigitalNZ API
 
