@@ -23,21 +23,26 @@ jobs:
       max-parallel: 2
       matrix:
         batch: ${{ fromJSON(inputs.batches) }}
+    env:
+      ENTRY: ${{ matrix.batch }}
     steps:
+      - run: |
+          echo "BATCH=${ENTRY%%#*}" >> $GITHUB_ENV
+          if [[ "$ENTRY" == *#* ]]; then echo "SHARD=${ENTRY##*#}" >> $GITHUB_ENV; else echo "SHARD=0/1" >> $GITHUB_ENV; fi
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: '3.12'}
       - run: pip install numpy==2.1.3
       - name: check access (abort on bot challenge)
         run: |
-          code=$(curl -s -o /dev/null -w '%{http_code}' -I -A 'agony-cipher-research/0.1 (academic research; bulk data)' "https://chroniclingamerica.loc.gov/data/ocr/${{ matrix.batch }}.tar.bz2")
+          code=$(curl -s -o /dev/null -w '%{http_code}' -I -A 'agony-cipher-research/0.1 (academic research; bulk data)' "https://chroniclingamerica.loc.gov/data/ocr/${BATCH}.tar.bz2")
           echo "HTTP $code"; if [ "$code" != "200" ]; then echo "not 200 - stopping (respecting access controls)"; exit 1; fi
       - name: stream and detect
         run: |
-          curl -sfL -A 'agony-cipher-research/0.1 (academic research; bulk data)' https://chroniclingamerica.loc.gov/data/ocr/${{ matrix.batch }}.tar.bz2 | SCAN_MODE=${{ inputs.mode }} python3 src/batch_process.py ${{ matrix.batch }} out 1320 ${{ inputs.lccn }} ${{ inputs.seqs }} || true
-          if [ "${{ inputs.mode }}" = "v7" ]; then python3 src/batch_confirm.py out || true; fi
+          curl -sfL -A 'agony-cipher-research/0.1 (academic research; bulk data)' https://chroniclingamerica.loc.gov/data/ocr/${BATCH}.tar.bz2 | SHARD=${SHARD} SCAN_MODE=${{ inputs.mode }} python3 src/batch_process.py ${BATCH} out 1320 ${{ inputs.lccn }} ${{ inputs.seqs }} || true
+          if [ "${{ inputs.mode }}" != "personals" ]; then python3 src/batch_confirm.py out || true; fi
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: scan-${{ matrix.batch }}
+          name: scan-${{ strategy.job-index }}
           path: out/

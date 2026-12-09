@@ -1,0 +1,276 @@
+{
+ "N": 12,
+ "summary": {
+  "simple": {
+   "not_flagged": 8,
+   "prescreened": 1,
+   "verified": 2,
+   "verified_wrong": 1
+  },
+  "mono": {
+   "verified": 1,
+   "not_flagged": 10,
+   "flagged": 1
+  },
+  "poly": {
+   "flagged": 5,
+   "not_flagged": 5,
+   "verified_wrong": 1,
+   "verified": 1
+  }
+ },
+ "rows": [
+  {
+   "family": "simple",
+   "i": 0,
+   "n_words": 24,
+   "stage": "not_flagged",
+   "pt": null
+  },
+  {
+   "family": "simple",
+   "i": 1,
+   "n_words": 13,
+   "stage": "prescreened",
+   "pt": null
+  },
+  {
+   "family": "simple",
+   "i": 2,
+   "n_words": 11,
+   "stage": "not_flagged",
+   "pt": null
+  },
+  {
+   "family": "simple",
+   "i": 3,
+   "n_words": 23,
+   "stage": "not_flagged",
+   "pt": null
+  },
+  {
+   "family": "simple",
+   "i": 4,
+   "n_words": 11,
+   "stage": "not_flagged",
+   "pt": null
+  },
+  {
+   "family": "simple",
+   "i": 5,
+   "n_words": 26,
+   "stage": "not_flagged",
+   "pt": null
+  },
+  {
+   "family": "simple",
+   "i": 6,
+   "n_words": 26,
+   "stage": "verified",
+   "pt": "d v side the while nnt knowing how poor a bargain the latter had made i tried to help him with my ex"
+  },
+  {
+   "family": "simple",
+   "i": 7,
+   "n_words": 24,
+   "stage": "not_flagged",
+   "pt": null
+  },
+  {
+   "family": "simple",
+   "i": 8,
+   "n_words": 30,
+   "stage": "not_flagged",
+   "pt": null
+  },
+  {
+   "family": "simple",
+   "i": 9,
+   "n_words": 17,
+   "stage": "verified_wrong",
+   "pt": "x p myself and thqt their deehs would pook no better in print the next year i sometimes caudht t ufo"
+  },
+  {
+   "family": "simple",
+   "i": 10,
+   "n_words": 28,
+   "stage": "not_flagged",
+   "pt": null
+  },
+  {
+   "family": "simple",
+   "i": 11,
+   "n_words": 13,
+   "stage": "verified",
+   "pt": "ozdvo thought he should live as i did if he had the means i p"
+  },
+  {
+   "family": "mono",
+   "i": 0,
+   "n_words": 30,
+   "stage": "verified",
+   "pt": "tbeuw getting in late from southern lazes and tndulging at last in unrestrained complaint and mutual"
+  },
+  {
+   "family": "mono",
+   "i": 1,
+   "n_words": 13,
+   "stage": "not_flagged",
+   "pt": null
+  },
+  {
+   "family": "mono",
+   "i": 2,
+   "n_words": 25,
+   "stage": "not_flagged",
+   "pt": null
+  },
+  {
+   "family": "mono",
+   "i": 3,
+   "n_words": 26,
+   "stage": "flagged",
+   "pt": null
+  },
+  {
+   "family": "mono",
+   "i": 4,
+   "n_words": 12,
+   "stage": "not_flagged",
+   "pt": null
+  },
+  {
+   "family": "mono",
+   "i": 5,
+   "n_words": 24,
+   "stage": "not_flagged",
+   "pt": null
+  },
+  {
+   "family": "mono",
+   "i": 6,
+   "n_words": 25,
+   "stage": "not_flagged",
+   "pt": null
+  },
+  {
+   "family": "mono",
+   "i": 7,
+   "n_words": 29,
+   "stage": "not_flagged",
+   "pt": null
+  },
+  {
+   "family": "mono",
+   "i": 8,
+   "n_words": 25,
+   "stage": "not_flagged",
+   "pt": null
+  },
+  {
+   "family": "mono",
+   "i": 9,
+   "n_words": 10,
+   "stage": "not_flagged",
+   "pt": null
+  },
+  {
+   "family": "mono",
+   "i": 10,
+   "n_words": 28,
+   "stage": "not_flagged",
+   "pt": null
+  },
+  {
+   "family": "mono",
+   "i": 11,
+   "n_words": 13,
+   "stage": "not_flagged",
+   "pt": null
+  },
+  {
+   "family": "poly",
+   "i": 0,
+   "n_words": 24,
+   "stage": "flagged",
+   "pt": null
+  },
+  {
+   "family": "poly",
+   "i": 1,
+   "n_words": 21,
+   "stage": "flagged",
+   "pt": null
+  },
+  {
+   "family": "poly",
+   "i": 2,
+   "n_words": 26,
+   "stage": "flagged",
+   "pt": null
+  },
+  {
+   "family": "poly",
+   "i": 3,
+   "n_words": 23,
+   "stage": "not_flagged",
+   "pt": null
+  },
+  {
+   "family": "poly",
+   "i": 4,
+   "n_words": 18,
+   "stage": "verified_wrong",
+   "pt": "qhdbq a duevlum out a bellum a war between two racew of ants the red alwayt pitted against the q"
+  },
+  {
+   "family": "poly",
+   "i": 5,
+   "n_words": 22,
+   "stage": "flagged",
+   "pt": null
+  },
+  {
+   "family": "poly",
+   "i": 6,
+   "n_words": 20,
+   "stage": "not_flagged",
+   "pt": null
+  },
+  {
+   "family": "poly",
+   "i": 7,
+   "n_words": 26,
+   "stage": "not_flagged",
+   "pt": null
+  },
+  {
+   "family": "poly",
+   "i": 8,
+   "n_words": 26,
+   "stage": "flagged",
+   "pt": null
+  },
+  {
+   "family": "poly",
+   "i": 9,
+   "n_words": 24,
+   "stage": "not_flagged",
+   "pt": null
+  },
+  {
+   "family": "poly",
+   "i": 10,
+   "n_words": 23,
+   "stage": "not_flagged",
+   "pt": null
+  },
+  {
+   "family": "poly",
+   "i": 11,
+   "n_words": 21,
+   "stage": "verified",
+   "pt": "w w and speaks to the mob bedore him to those who can hear him but the writer whose more equable lif"
+  }
+ ]
+}

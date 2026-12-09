@@ -1,0 +1,14 @@
+{
+ "simple": {
+  "detected": 60,
+  "decrypted_half": 59
+ },
+ "mono": {
+  "detected": 0,
+  "decrypted_half": 0
+ },
+ "poly": {
+  "detected": 0,
+  "decrypted_half": 0
+ }
+}
