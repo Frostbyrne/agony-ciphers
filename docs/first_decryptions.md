@@ -27,9 +27,21 @@ We have not found this ad in the catalogues we checked. Those catalogues cover t
 | Survivors of the cheap pre-screen (plus the A3 shift route) | 139 + 2 |
 | Real-text word rate below 0.6 | 104 |
 | Rejected by a shuffled control | 34 |
-| Passed all 20 controls | 1, rejected on criterion 4 (see below) |
+| Passed all 20 controls | 1: a shipping schedule, a **false positive**, now also rejected by the A4 repetition filter |
 
-**The one control-passing candidate** (1874-10-16, p. 10) is a commodity price table: "Oct Oct Oct …". A mono key maps the repeated three-letter token to "the", and letter shuffling destroys the repetition. So controls that keep word lengths are weak against repetitive tables. We report this weakness openly. Criterion 4 (context) rejects the reading.
+**The one control-passing candidate** (1874-10-16, p. 10) is a shipping schedule: "Oct Oct … Liverpool … Bremen … Havre". A mono key maps the repeated three-letter token to "the", and letter shuffling destroys the repetition. So controls that keep word lengths are weak against repetitive tables. We report this weakness openly. Criterion 4 (context) rejects the reading.
+
+## Measured recall by cipher type (end to end, real Herald OCR pages, 3% simulated OCR noise)
+
+| Route | Simple (Caesar/Atbash) | General monoalphabetic | Vigenère/Beaufort/Porta |
+|---|---|---|---|
+| A2 candidate rule → pre-screen → verification (`results/recall_pipeline.json`, 12 per family) | 2/12 | 1/12 | 1/12 |
+| v7.1 shift-scan → verification with 30 controls (`results/recall_shift_e2e.json`) | **11/12 (92%)** | 0 (not designed for it) | 0 |
+
+**What this means:**
+- For **simple-key ciphers**, the dominant historical class (22 of Clay's 30), the shift route is a real search. Its first *Herald* pass covered only front pages; the all-page shift scan is below.
+- For **general substitution and periodic ciphers**, recall is **low (about 8%)**. Most are discarded by the cheap garbled-OCR filters, and running the solvers on every flagged window (about 10 per page) exceeds our shared compute. A null result for these types means little.
+- A letter-profile filter was tried and does not separate ciphers from flagged OCR garbage.
 
 ## Battery validation (before any unsolved item was attacked)
 
@@ -40,6 +52,20 @@ We have not found this ad in the catalogues we checked. Those catalogues cover t
 | Synthetic Vigenère, period 2–8 | 40/40 |
 | Synthetic general monoalphabetic | 27/40 |
 | Synthetic Playfair | 0/40, so Playfair is never claimed |
+
+## Papers Past (New Zealand) via the DigitalNZ API
+
+**Access.**
+- The Papers Past website sits behind a bot-protection challenge (Incapsula), so we did not access it.
+- The DigitalNZ API needs no key (shared limit: 10,000 calls a day) and returns article full text, marked "No known copyright restrictions".
+- We fetched at most 1 call every 2 seconds. The API returned HTTP 403 partway through 1882, and we stopped there.
+
+**Harvest.** 68,368 advertisement-column records matching "advertisements personal", 1860–1881 (partial 1882).
+
+**Result.**
+- The shift route found **0** simple-key ciphers in 57,586 records with a flagged non-English window.
+- As a check, 40 planted lowercase Caesar messages in the same records were all detected (40/40).
+- Coverage limits: only records matching the query, and only the first 1,200 characters of each column.
 
 ## Other items (appendix B; pre-registered nulls)
 

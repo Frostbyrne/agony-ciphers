@@ -15,5 +15,5 @@ def run(i):
 if __name__=='__main__':
     out=[]
     with ProcessPoolExecutor(2) as ex:
-        for r in ex.map(run,range(20)): out.append(r); print(r,flush=True)
+        for r in ex.map(run,range(int(sys.argv[1]) if len(sys.argv)>1 else 20)): out.append(r); print(r,flush=True)
     json.dump(out,open('results/recall_shift_e2e.json','w'),indent=1)

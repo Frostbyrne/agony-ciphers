@@ -1,0 +1,73 @@
+[
+ {
+  "i": 0,
+  "n": 21,
+  "stage": "verified",
+  "acc": 0.95
+ },
+ {
+  "i": 1,
+  "n": 28,
+  "stage": "verified",
+  "acc": 0.86
+ },
+ {
+  "i": 2,
+  "n": 10,
+  "stage": "not_detected"
+ },
+ {
+  "i": 3,
+  "n": 26,
+  "stage": "verified",
+  "acc": 0.88
+ },
+ {
+  "i": 4,
+  "n": 22,
+  "stage": "verified",
+  "acc": 1.0
+ },
+ {
+  "i": 5,
+  "n": 15,
+  "stage": "verified",
+  "acc": 0.87
+ },
+ {
+  "i": 6,
+  "n": 12,
+  "stage": "verified",
+  "acc": 0.92
+ },
+ {
+  "i": 7,
+  "n": 25,
+  "stage": "verified",
+  "acc": 0.96
+ },
+ {
+  "i": 8,
+  "n": 26,
+  "stage": "verified",
+  "acc": 0.85
+ },
+ {
+  "i": 9,
+  "n": 19,
+  "stage": "verified",
+  "acc": 0.95
+ },
+ {
+  "i": 10,
+  "n": 16,
+  "stage": "verified",
+  "acc": 0.81
+ },
+ {
+  "i": 11,
+  "n": 24,
+  "stage": "verified",
+  "acc": 0.92
+ }
+]

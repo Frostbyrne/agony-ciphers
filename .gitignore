@@ -4,3 +4,4 @@ __pycache__/
 results/*.log
 data/pages/
 bin_*
+results/paperspast/candidates.jsonl
