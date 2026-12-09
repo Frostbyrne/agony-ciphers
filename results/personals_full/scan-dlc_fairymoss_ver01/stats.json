@@ -1,0 +1,22 @@
+{
+ "batch": "dlc_fairymoss_ver01",
+ "lccn": "any",
+ "seqs": "any",
+ "pages_seen": 9197,
+ "pages_scanned": 9197,
+ "completed": true,
+ "detector": "v7 shiftscan (frozen) + v7.1 (R_MIN 0.5, tuned on 1875 control)",
+ "sample_names": [
+  "sn83030313/1845/01/01/ed-1/seq-1/ocr.txt",
+  "sn83030313/1845/01/01/ed-1/seq-2/ocr.txt",
+  "sn83030313/1845/01/01/ed-1/seq-3/ocr.txt",
+  "sn83030313/1845/01/01/ed-1/seq-4/ocr.txt",
+  "sn83030313/1845/01/02/ed-1/seq-1/ocr.txt"
+ ],
+ "seconds": 498.2772777080536,
+ "n_issues": 1136,
+ "date_range": [
+  "1845-01-01",
+  "1871-03-31"
+ ]
+}

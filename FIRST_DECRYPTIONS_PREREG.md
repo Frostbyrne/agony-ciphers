@@ -88,3 +88,11 @@ Both rules apply a token-cleanliness filter: at most 10% mixed-case tokens and a
 - **Attack:** battery family `poly` (Vigenère, Beaufort and Porta, periods 2–8) and `mono`.
 - **Claim condition:** the same criteria 1–2 as for the ads.
 - **Expectation:** a negative result, consistent with a one-time pad (IC 0.041).
+
+## Amendment A3 (2026-12-08): second pre-screen route (added before any verification result was seen)
+
+**Problem.** The known positive (1870-12-11) failed the pre-screen: word rate 0.25. Its flagged window includes trailing plain text, which dilutes the rate.
+
+**Change.** Candidates now also pass through the frozen v7.1 shift-scan (sliding windows of 10 tokens). Its hits join the survivors and go through the same verification.
+
+**Effect.** Candidate generation only. Criteria 1–4 are unchanged.

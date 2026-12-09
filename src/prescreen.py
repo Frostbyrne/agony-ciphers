@@ -24,10 +24,13 @@ def one(c):
 if __name__=='__main__':
     cands=[json.loads(l) for l in open(sys.argv[1])]
     seen=set(); cands=[c for c in cands if not (c['text'] in seen or seen.add(c['text']))]
-    out=open(sys.argv[2],'w'); n=0
+    logf=sys.argv[2]+'.all'; done=set()
+    if os.path.exists(logf): done={json.loads(l)['text'] for l in open(logf)}
+    cands=[c for c in cands if c['text'] not in done]; print('to screen',len(cands),'already',len(done),flush=True)
+    out=open(sys.argv[2],'a'); allf=open(logf,'a'); n=0
     with ProcessPoolExecutor(2) as ex:
         for c in ex.map(one,cands,chunksize=8):
             if c is None: continue
-            n+=1
+            n+=1; allf.write(json.dumps({k:c[k] for k in ('text','pre_family','pre_rate','pre_distinct')})+'\n'); allf.flush()
             if c['pre_rate']>=0.5 and c['pre_distinct']>=3: out.write(json.dumps(c)+'\n'); out.flush()
     print('screened',n)
