@@ -61,3 +61,12 @@ def shuffled(text,i):
     import random
     ws=words_of(text); L=list(''.join(ws)); random.Random(1000+i).shuffle(L); it=iter(L)
     return ' '.join(''.join(next(it) for _ in w) for w in ws)
+
+def type_shuffled(text,i):
+    """Repetition-preserving control: letters shuffled across distinct word types; repeated words stay repeated."""
+    import random
+    ws=words_of(text); types=list(dict.fromkeys(ws)); L=list(''.join(types)); random.Random(5000+i).shuffle(L); it=iter(L)
+    m={t:''.join(next(it) for _ in t) for t in types}
+    return ' '.join(m[w] for w in ws)
+def ttr(text):
+    ws=[w for w in words_of(text) if len(w)>=3]; return len(set(ws))/len(ws) if ws else 0.0

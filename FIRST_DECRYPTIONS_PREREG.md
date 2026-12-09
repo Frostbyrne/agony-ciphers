@@ -96,3 +96,13 @@ Both rules apply a token-cleanliness filter: at most 10% mixed-case tokens and a
 **Change.** Candidates now also pass through the frozen v7.1 shift-scan (sliding windows of 10 tokens). Its hits join the survivors and go through the same verification.
 
 **Effect.** Candidate generation only. Criteria 1–4 are unchanged.
+
+## Amendment A4 (2026-12-08): stricter screen after a table false positive (conservative change)
+
+The only candidate to pass all 20 controls (Herald 1874-10-16, p. 10) was a shipping schedule: "Oct Oct … Liverpool … Bremen … Havre". A monoalphabetic key maps the repeated token to "the", and letter-shuffled controls destroy that repetition.
+
+**Added:**
+- **(a) Repetition filter.** Candidates are rejected when the distinct-word ratio (tokens of 3 or more letters) is below 0.5. All Clay cipher ads are ≥ 0.64; the false positive is 0.24.
+- **(b) Ten extra controls.** These preserve repetition: letters are shuffled across distinct word types, so repeated words stay repeated. A claim must beat all 30 controls (20 + 10) on criteria 1–2.
+
+This only makes acceptance harder. The 1874 item is recorded as a false positive.
