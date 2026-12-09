@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Automated mining of Chronicling America for enciphered Victorian newspaper personal-column messages, with a pre-registered detector, calibrated solvers and controls"
+authors:
+  - name: "Frostbyrne"
+version: "1.0.0"
+date-released: "2026-12-09"
+repository-code: "https://github.com/Frostbyrne/agony-ciphers"
