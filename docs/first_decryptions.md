@@ -102,3 +102,13 @@ Read this result as "none found at this recall", not "none exist".
 - **Open and uninventoried.** The *Herald* after 1875, and New Zealand's Papers Past.
 
 *Prepared with AI assistance (Claude). The readings and the context judgement (criterion 4) are the model's; all inputs are published for audit.*
+
+## Follow-up (2026-12-10): stronger solver re-screen
+
+[personals-solver v1.0.0](https://github.com/Frostbyrne/personals-solver) was built to fix the low general-substitution and Vigenère recall above:
+- a period-newspaper language model, word scoring that tolerates OCR errors, and parallel tempering;
+- **test key recovery: 279/300 (93%)** on held-out synthetic Herald ads, with up to 6% OCR noise.
+
+It re-screened **68,031** candidates: Herald 1844–1879 and Papers Past 1860–1881. Of 610 survivors, 4 passed both control criteria. All 4 were false positives (OCR-garbled English solved by near-identity keys, and one repetitive table).
+
+**Verified new decryptions: still 0.** The remaining recall limit is candidate generation on damaged OCR, not the solver.
